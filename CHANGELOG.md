@@ -1,5 +1,8 @@
 # O que mudou
 
+## 1.9.0 (28/11/2026)
+- Skill nova conselho (palavra CONSELHO): o Claude para de concordar com tudo. 5 conselheiros que pensam diferente, revisão às cegas e um presidente que fecha com veredito, maior risco e próximo passo.
+
 ## 1.8.0 (28/11/2026)
 - Todas as 23 skills fecham com uma conferência: "No fim: confere se deu certo". O Claude passa por 4 a 6 pontos daquela skill e responde numa linha só: "TUDO CERTO: ..." ou "FALTA: ... → o que fazer". Pra conferir de novo depois, é só escrever "confere a skill <nome>". A conferência nunca pede senha, chave ou código na conversa e não gasta nada.
 - Cada GUIA.md ganhou a mesma lista, pra quem faz à mão.

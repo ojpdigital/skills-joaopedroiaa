@@ -236,6 +236,16 @@
       "skills": [
         "./skills/reuniao-no-claude"
       ]
+    },
+    {
+      "name": "conselho",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Conselho de 5 conselheiros pra decidir: o do contra, primeiros princípios, o expansionista, o de fora e o executor, revisão às cegas e um presidente que fecha com veredito e próximo passo.",
+      "skills": [
+        "./skills/conselho"
+      ]
     }
   ]
 }
