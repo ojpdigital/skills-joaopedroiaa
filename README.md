@@ -28,6 +28,7 @@ As skills que eu entrego no Instagram, prontas pra usar. Você cola uma mensagem
 | LISTA | [melhores-plugins-claude](skills/melhores-plugins-claude) | Os 25 melhores plugins, skills e conectores grátis pro Claude Code no GitHub, conferidos ao vivo com links oficiais e instalação guiada | [GUIA](skills/melhores-plugins-claude/GUIA.md) |
 | REUNIÃO | [reuniao-no-claude](skills/reuniao-no-claude) | Instala o Yogurt (grava reunião sem robô, grátis e local), liga o português, conecta o MCP no Claude e traz 9 prompts prontos de pós-reunião | [GUIA](skills/reuniao-no-claude/GUIA.md) |
 | CONSELHO | [conselho](skills/conselho) | O Claude para de concordar com tudo: 5 conselheiros, revisão às cegas e um veredito com o próximo passo | [GUIA](skills/conselho/GUIA.md) |
+| EQUIPE | [equipe-de-ia](skills/equipe-de-ia) | A empresa de uma pessoa só: 15 funcionários de IA em 3 partes, o que cada um faz, e o primeiro montado em 15 minutos | [GUIA](skills/equipe-de-ia/GUIA.md) |
 
 ## O jeito mais fácil: cole uma mensagem no Claude
 

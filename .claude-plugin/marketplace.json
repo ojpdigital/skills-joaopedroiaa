@@ -246,6 +246,16 @@
       "skills": [
         "./skills/conselho"
       ]
+    },
+    {
+      "name": "equipe-de-ia",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "A equipe de IA da empresa de uma pessoa só: 15 funcionários (agentes) em 3 partes, com o que cada um faz, quando roda e do que precisa, e o primeiro montado em 15 minutos.",
+      "skills": [
+        "./skills/equipe-de-ia"
+      ]
     }
   ]
 }

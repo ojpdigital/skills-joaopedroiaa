@@ -1,5 +1,8 @@
 # O que mudou
 
+## 1.10.0 (28/11/2026)
+- Skill nova equipe-de-ia (palavra EQUIPE): os 15 funcionários de IA da empresa de uma pessoa só, em 3 partes, e o primeiro montado com você em 15 minutos.
+
 ## 1.9.0 (28/11/2026)
 - Skill nova conselho (palavra CONSELHO): o Claude para de concordar com tudo. 5 conselheiros que pensam diferente, revisão às cegas e um presidente que fecha com veredito, maior risco e próximo passo.
 
