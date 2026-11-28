@@ -44,6 +44,16 @@ Respeite os direitos do vídeo original: corte de vídeo dos outros pede crédit
 ## No celular
 O caminho é o mesmo (YouTube e Claude no navegador do celular), mas NÃO testei no celular. Se a transcrição não aparecer no app do YouTube, use o computador.
 
+## Confere se deu certo
+
+No fim, passe por esta lista:
+- [ ] Os 5 cortes estão no formato do `PROMPT-CORTES.md`, com 20 a 60 s cada e sem se sobrepor. Se não: refaça o Passo 2.
+- [ ] O início, o fim e a frase do gancho de cada corte existem na transcrição. Algum não bate: refaça esse corte (Passo 3).
+- [ ] Se cortou: os `corte-<n>.mp4` existem e o `ffprobe` mostra 1080x1920 e a duração do corte. Se não: rode o ffmpeg do Passo 4 de novo pro corte que falhou.
+- [ ] O crédito ao canal do vídeo original está junto de cada corte. Se não: acrescente.
+
+Quer que o Claude confira por você? Com a skill instalada, escreva `confere a skill cortes-virais`. Ele responde "TUDO CERTO" ou diz o que falta e o que fazer. Ele nunca pede senha nem chave na conversa.
+
 ## O próximo passo
 
 Corte é o começo. O que eu faço hoje é a IA criar o vídeo inteiro sem eu aparecer: foi assim que eu criei o Seu João, um senhor que não existe e posta todo dia. [Gravei uma aula mostrando como montei ele do zero.](https://tutorialdaia.site/aula/?utm_source=github&utm_medium=skill&utm_campaign=cortes-virais)

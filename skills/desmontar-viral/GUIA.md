@@ -43,6 +43,16 @@ Dica: dá pra ligar um modelo que vê vídeo (o Gemini serve) pra ele acertar ma
 - 23 legendas com tempo, 21 efeitos sonoros (11 sons diferentes), voz gravada de verdade e música de biblioteca.
 - O plano pra refazer: 3 cenas pra gravar e 1 projeto de código pras telas.
 
+## Confere se deu certo
+
+No fim, passe por esta lista:
+- [ ] `rea/bin/rea-video --help` responde (no Windows, `rea\Scripts\rea-video --help`). Se não: refaça o Passo 2.
+- [ ] `saida/breakdown.json`, `saida/report.html` e o `.srt` existem. Se não: rode o Passo 3 de novo (leva alguns minutos).
+- [ ] A entrega tem os 3 números: cortes por minuto, segundos por cena e duração do gancho. Se não: leia o `breakdown.json` de novo e complete.
+- [ ] O plano pra refazer usa o tema dele, não o texto do viral. Se não: pergunte o tema e refaça o plano.
+
+Quer que o Claude confira por você? Com a skill instalada, escreva `confere a skill desmontar-viral`. Ele responde "TUDO CERTO" ou diz o que falta e o que fazer. Ele nunca pede senha nem chave na conversa.
+
 ## Pra que eu uso
 Antes de modelar um viral, eu desmonto ele: vejo onde estão os cortes, quanto tempo cada tela fica e onde entra cada efeito. Aí eu refaço com o meu conteúdo, no mesmo ritmo.
 

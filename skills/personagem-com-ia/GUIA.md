@@ -177,5 +177,16 @@ Todo dia:
 - Preço, horário e serviço só entram se você confirmou. O que a IA não souber, ela marca [CONFIRMAR] ou [PREENCHER].
 - Clínica, veterinário, dentista ou estética: sem promessa de cura ou de resultado; siga as regras de propaganda do conselho da sua profissão.
 
+## Confere se deu certo
+
+No fim, passe por esta lista:
+- [ ] A pasta `personagem-<nome>/` tem `ficha.md`, `foto-base.txt`, `rotina.md` e pelo menos um `roteiros/<AAAA-MM-DD>.md` (no site, os blocos foram entregues). Se não: rode o prompt do passo que falta.
+- [ ] A ficha tem nome, bordão e "O que ele nunca diz". Se não: refaça o Passo 1.
+- [ ] O roteiro saiu de um viral real, com o link anotado, e os [CONFIRMAR] estão marcados. Se não: refaça o Passo 4.
+- [ ] A [PALAVRA] do roteiro é a mesma do direct do Passo 5. Se não: troque pra ficar igual.
+- [ ] Nenhum rosto ou voz de pessoa real sem autorização. Se não: troque por um rosto e uma voz criados.
+
+Quer que o Claude confira por você? Com a skill instalada, escreva `confere a skill personagem-com-ia`. Ele responde "TUDO CERTO" ou diz o que falta e o que fazer. Ele nunca pede senha nem chave na conversa.
+
 ## O próximo passo
 É assim que eu fiz o Seu João, um senhor de 70 anos da roça que não existe e já passou de 355 mil seguidores. Se quiser ver como eu montei ele do zero, eu gravei uma aula: o link chega no direct.

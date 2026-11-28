@@ -35,5 +35,16 @@ O que mudou no meu teste, com o mesmo pedido ("escreve um roteiro de reel de 30 
 
 No meu teste ele escolheu o lote de reels da semana e escreveu a skill inteira (pergunta o tema, propõe 7 ganchos, espera eu aprovar, escreve roteiro e legenda).
 
+## Confere se deu certo
+
+No fim, passe por esta lista:
+- [ ] A instrução está gravada (`CLAUDE.md` da pasta ou `~/.claude/CLAUDE.md`), com até 1.200 caracteres, e o que já existia continua lá; no chat, ele confirmou que colou no campo de instruções. Se não: refaça o Passo 2.
+- [ ] O teste lado a lado (jeito antigo e jeito novo) foi mostrado. Se não: faça o mesmo pedido curto dos dois jeitos.
+- [ ] Se ele topou o segundo cérebro: `segundo-cerebro/LEIA-PRIMEIRO.md` existe, lista os arquivos, e o `CLAUDE.md` manda ler. Se não: refaça o Passo 3.
+- [ ] Nenhum arquivo tem senha, documento ou conta de banco. Achou: tire e avise.
+- [ ] A skill nova existe em `.claude/skills/<nome>/SKILL.md`, com `name` e `description`. Se não: refaça o Passo 4.
+
+Quer que o Claude confira por você? Com a skill instalada, escreva `confere a skill claude-do-seu-jeito`. Ele responde "TUDO CERTO" ou diz o que falta e o que fazer. Ele nunca pede senha nem chave na conversa.
+
 ## Onde isso me leva
 Foi com esse mesmo Claude, configurado assim, que eu criei o Seu João, um personagem feito com IA que posta todo dia sem eu aparecer. [Gravei uma aula mostrando como montei ele do zero.](https://tutorialdaia.site/aula/?utm_source=github&utm_medium=skill&utm_campaign=claude-do-seu-jeito)

@@ -48,5 +48,16 @@ Quer que ele chame mais (ou menos)? Escreva isso no seu `CLAUDE.md` (o arquivo d
 - Que o Claude Code 2.1.327 já traz `advisorModel` e `CLAUDE_CODE_SUBAGENT_MODEL_FORCE`.
 - O que eu não medi: quanto economiza numa sessão real. Isso muda com o tipo de tarefa.
 
+## Confere se deu certo
+
+No fim, passe por esta lista:
+- [ ] `python3 -m json.tool ~/.claude/settings.json` não dá erro. Quebrou: volte a cópia `settings.json.bak` e refaça.
+- [ ] O arquivo tem `"model": "sonnet"` e `"advisorModel": "opus"`. Se não: refaça o Passo 2.
+- [ ] O `env` tem `CLAUDE_CODE_SUBAGENT_MODEL` em `haiku` (e o `_FORCE`, se ele quis), num `env` só. Se não: refaça o Passo 3.
+- [ ] O `CLAUDE.md` tem o bloco "Conselheiro". Se não: refaça o Passo 4.
+- [ ] Numa sessão nova aparece o aviso do Advisor e o `/model` mostra Sonnet (ele abre e te diz). Não apareceu: veja o "Bom saber" (`DISABLE_TELEMETRY` ou `availableModels` sem o Opus).
+
+Quer que o Claude confira por você? Com a skill instalada, escreva `confere a skill economizar-tokens`. Ele responde "TUDO CERTO" ou diz o que falta e o que fazer. Ele nunca pede senha nem chave na conversa.
+
 ## O próximo passo
 Foi com esse mesmo Claude que eu criei o Seu João, um senhor que não existe e posta vídeo todo dia sem eu aparecer. [Gravei uma aula mostrando como ele foi montado do zero.](https://tutorialdaia.site/aula/?utm_source=github&utm_medium=skill&utm_campaign=economizar-tokens)

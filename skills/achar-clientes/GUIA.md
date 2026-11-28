@@ -44,5 +44,16 @@ sellbird companies --out minha-lista.csv
 ## Onde a fonte grátis não chega
 O mapa grátis acha negócio com endereço: dentista, clínica, advogado, contador, farmácia, supermercado, padaria, encanador, eletricista e mais alguns (no arquivo, com o nome em inglês ou espanhol que a skill lista). Academia, imobiliária, restaurante ou salão pedem uma das fontes pagas (`sellbird discover --providers` mostra o custo antes; a mais barata sai por uns US$ 0,37 a cada 1.000 empresas, com depósito mínimo de US$ 50 pra começar).
 
+## Confere se deu certo
+
+No fim, passe por esta lista:
+- [ ] `cd ~/sellbird && .venv/bin/sellbird --help` responde. Se não: refaça o Passo 2.
+- [ ] `~/sellbird/sellbird.local.yaml` existe e o `icp.industries` tem só um termo da lista da fonte grátis. Se não: volte ao Passo 3 e troque pelo termo da lista.
+- [ ] `sellbird companies` mostra pelo menos 1 empresa. Deu zero: troque a cidade ou o tipo de negócio (Passo 3) e rode o `discover` de novo; deu "406", siga o Passo 4.
+- [ ] `~/sellbird/minha-lista.csv` existe e tem mais de 1 linha. Se não: rode o `companies --out` do Passo 5.
+- [ ] Se ele configurou e-mail: `require_approval` continua `true` e nada saiu sem aprovação (`sellbird outbox`). Está `false`: avise e, com o ok dele, volte pra `true`.
+
+Quer que o Claude confira por você? Com a skill instalada, escreva `confere a skill achar-clientes`. Ele responde "TUDO CERTO" ou diz o que falta e o que fazer. Ele nunca pede senha nem chave na conversa.
+
 ## O próximo passo
 Achar cliente é a parte de ir atrás. O que eu faço com a IA é o contrário: conteúdo que traz a pessoa até mim sem eu aparecer. Foi com o Claude que eu criei o Seu João, um senhor que não existe e posta vídeo todo dia. [Gravei uma aula mostrando como ele foi montado do zero.](https://tutorialdaia.site/aula/?utm_source=github&utm_medium=skill&utm_campaign=achar-clientes)

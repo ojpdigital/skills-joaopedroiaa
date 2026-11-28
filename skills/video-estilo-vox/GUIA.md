@@ -65,6 +65,17 @@ No meu teste o render de 25 s levou 19,6 s.
 
 Prompt base pra qualquer um deles: "Usa a skill vox-explainer e faz um explicativo estilo Vox de 30 segundos, vertical 1080x1920, sobre <tema>. Tudo em português, com fonte pra todo número que aparecer na tela."
 
+## Confere se deu certo
+
+No fim, passe por esta lista:
+- [ ] `ls .claude/skills` mostra `hyperframes` e `vox-explainer`. Se não: refaça o Passo 2.
+- [ ] `out/video.mp4` existe e o `ffprobe` mostra 1080x1920 e de 25 a 30 s. Se não: refaça o Passo 5.
+- [ ] Os quadros do snapshot não têm texto encavalado nem fora da tela. Se não: arrume, tire o snapshot e renderize de novo.
+- [ ] Todo nome, número e data na tela tem fonte. Se não: o que não tem fonte sai da tela.
+- [ ] Nenhuma API paga foi usada (locução só se ele pediu, com o preço antes). Se não: avise o que foi usado.
+
+Quer que o Claude confira por você? Com a skill instalada, escreva `confere a skill video-estilo-vox`. Ele responde "TUDO CERTO" ou diz o que falta e o que fazer. Ele nunca pede senha nem chave na conversa.
+
 ## O próximo passo
 
 O próximo passo depois disso é o vídeo nem precisar de você na frente da câmera. Foi com esse mesmo Claude que eu criei o Seu João, um senhor que não existe e posta todo dia sem eu aparecer. [Gravei uma aula mostrando como montei ele do zero.](https://tutorialdaia.site/aula/?utm_source=github&utm_medium=skill&utm_campaign=video-estilo-vox)

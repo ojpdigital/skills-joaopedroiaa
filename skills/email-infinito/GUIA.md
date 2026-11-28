@@ -74,6 +74,17 @@ Limite: o Email Routing só RECEBE e encaminha. Pra responder como `contato@seud
 
 Fontes: https://developers.cloudflare.com/email-routing/get-started/enable-email-routing/ e https://developers.cloudflare.com/email-routing/setup/email-routing-addresses/ ("Email Routing supports subaddressing, also known as plus addressing, as defined in RFC 5233"; Catch-all: "forwards every email sent to your domain [...] to a single destination").
 
+## Confere se deu certo
+
+No fim, passe por esta lista:
+- [ ] `filtros-gmail-<usuario>.xml` existe, não tem mais "SEUNOME" (`grep -c SEUNOME` dá 0) e tem 12 filtros (`grep -c "<entry"` dá 12). Se não: gere de novo pelo Passo 3.
+- [ ] A tabela de endereços com + está com o usuário dele. Se não: refaça o Passo 2.
+- [ ] Ele importou os filtros e vê o marcador Cadastros no Gmail (ele confere e te diz; você não entra na conta dele). Se não: refaça o caminho do Passo 3 no Gmail pelo computador.
+- [ ] Um e-mail mandado de outro endereço pra `<usuario>+teste@gmail.com` chegou na caixa dele. Não chegou: confira se o usuário está escrito certo.
+- [ ] Se tem domínio: um e-mail pra `contato@<dominio>` chegou no Gmail. Se não: espere a mudança no DNS (até 24 h) e confira se o Gmail de destino foi verificado na Cloudflare.
+
+Quer que o Claude confira por você? Com a skill instalada, escreva `confere a skill email-infinito`. Ele responde "TUDO CERTO" ou diz o que falta e o que fazer. Ele nunca pede senha nem chave na conversa.
+
 ## Um passo além
 
 Esse truque do + serve pra mais uma coisa: ter um e-mail pra cada perfil novo que você abrir, sem criar outra conta. Vai precisar disso se quiser criar um personagem com IA, como eu fiz com o Seu João, um senhor que não existe e posta todo dia sem eu aparecer. [Gravei uma aula mostrando como eu criei ele, do zero.](https://tutorialdaia.site/aula/?utm_source=github&utm_medium=skill&utm_campaign=email-infinito)

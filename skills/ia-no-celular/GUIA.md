@@ -55,6 +55,16 @@ O app também gera imagem no celular (Stable Diffusion): você escreve o que que
 - Rodei os dois modelos Dolphin da tabela com a **internet cortada** (o `curl` no Google falha) pelo mesmo motor do app: o de 1B respondeu a 82 tokens (pedaços de palavra) por segundo e o de 3B a 19, num processador de computador.
 - **Não testei dentro de um celular.** O teste foi no computador, com o mesmo motor e os mesmos modelos. No celular a velocidade depende do aparelho.
 
+## Confere se deu certo
+
+No fim, passe por esta lista:
+- [ ] O app veio da App Store, da Play Store ou do GitHub oficial (pergunte de onde ele baixou). Veio de outro lugar: desinstale e baixe por um dos 3 links do Passo 2.
+- [ ] O modelo baixado cabe na memória dele pela tabela do Passo 3 e aparece na lista do app. Se não: baixe o menor que cabe, com Wi-Fi.
+- [ ] Com o modo avião ligado, uma pergunta simples ("me dá 3 ideias de almoço") tem resposta. Se não: abra uma conversa nova e escolha o modelo baixado; travou, troque pelo menor.
+- [ ] Só a permissão do recurso que ele vai usar está liberada. Se não: tire as outras nas configurações do celular.
+
+Quer que o Claude confira por você? Com a skill instalada, escreva `confere a skill ia-no-celular`. Ele responde "TUDO CERTO" ou diz o que falta e o que fazer. Ele nunca pede senha nem chave na conversa.
+
 ## O próximo passo
 
 IA no celular é a base. Eu fui além: criei com IA um personagem, o Seu João, um senhor que não existe e posta vídeo todo dia sem eu aparecer. [Gravei uma aula mostrando na tela como eu montei ele do zero.](https://tutorialdaia.site/aula/?utm_source=github&utm_medium=skill&utm_campaign=ia-no-celular)

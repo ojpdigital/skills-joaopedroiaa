@@ -65,6 +65,17 @@ Cole no `CLAUDE.md` do seu projeto:
 
 A última linha é escolha minha, não do post: o Thariq diz que parou de usar Markdown pra quase tudo, mas se chama de "maximalista do HTML". Sobre gastar mais token, ele diz que o HTML gasta mais, mas que você lê muito mais e a resposta sai melhor.
 
+## Confere se deu certo
+
+No fim, passe por esta lista:
+- [ ] O arquivo `.html` está na pasta, com nome que diz o que é. Se não: salve com um nome claro.
+- [ ] Ele não carrega nada de fora: procure `<link`, `src="http` e `@import` no arquivo (link clicável pode; fonte, CDN e imagem de fora, não). Se não: ponha dentro do arquivo ou tire.
+- [ ] Abre sem texto cortado, sobreposto ou fora da tela (no navegador, se tiver; senão relendo o HTML). Se não: corrija e confira de novo.
+- [ ] Todo número tem a fonte embaixo. Se não: ponha a fonte ou tire o número.
+- [ ] Se ele quis deixar fixo: o bloco "Formato das entregas" está no `CLAUDE.md`. Se não: acrescente.
+
+Quer que o Claude confira por você? Com a skill instalada, escreva `confere a skill html-no-lugar-de-markdown`. Ele responde "TUDO CERTO" ou diz o que falta e o que fazer. Ele nunca pede senha nem chave na conversa.
+
 ## O próximo passo
 
 Foi com esse mesmo Claude que eu criei o Seu João, um senhor que não existe e posta vídeo todo dia sem eu aparecer. O HTML é ótimo pra você entender o que a IA fez; o que paga mesmo é a IA fazer o vídeo sem precisar de você. [Gravei uma aula mostrando como eu montei ele do zero.](https://tutorialdaia.site/aula/?utm_source=github&utm_medium=skill&utm_campaign=html-no-lugar-de-markdown)

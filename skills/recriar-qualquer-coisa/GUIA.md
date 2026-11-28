@@ -38,5 +38,16 @@ O projeto fica em `Documentos/Craft Anything`: o resultado em `app/` e cada comp
 - Baixei a versão 0.6.1 pra Linux, conferi o código SHA256 da release (prova que o arquivo não foi alterado) e rodei o `doctor`: achou o Chrome e o Claude Code instalado (ainda sem login).
 - O que eu não testei: abrir o app num site e uma recriação inteira. Ela roda no seu Claude Code logado; na minha máquina de teste ele não estava logado.
 
+## Confere se deu certo
+
+No fim, passe por esta lista:
+- [ ] `<cli> doctor` não aponta falta (o Chrome ou o Chromium foi achado). Se não: faça o que o doctor mandar.
+- [ ] `claude auth status` diz que está logado (o login ele faz na tela dele; você não pede senha). Se não: peça pra ele rodar `claude auth login`.
+- [ ] O projeto existe em `~/Documents/Craft Anything` (ou `~/Documentos`), com `app/`, `checks/` e `craft.json`. Se não: refaça o Passo 4.
+- [ ] A última comparação em `checks/` foi mostrada, com o quanto ficou parecido. Se não: abra e mostre.
+- [ ] As aprovações estão como ele quer (Outros comandos em Perguntar, se ele pediu). Se não: ajuste em Aprovações ou com `/approvals commands ask`.
+
+Quer que o Claude confira por você? Com a skill instalada, escreva `confere a skill recriar-qualquer-coisa`. Ele responde "TUDO CERTO" ou diz o que falta e o que fazer. Ele nunca pede senha nem chave na conversa.
+
 ## O próximo passo
 Eu uso o Claude Code pra produzir os vídeos do Seu João, um senhor que não existe e posta vídeo todo dia sem eu aparecer. [Gravei uma aula mostrando como ele foi montado do zero.](https://tutorialdaia.site/aula/?utm_source=github&utm_medium=skill&utm_campaign=recriar-qualquer-coisa)

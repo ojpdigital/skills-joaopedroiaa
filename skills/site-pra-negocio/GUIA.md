@@ -61,5 +61,16 @@ Copie o código da resposta num arquivo de texto e salve como `site-<nome>.html`
 - Um negócio por vez, pessoalmente ou pelo telefone da ficha. Nada de mensagem em massa.
 - Os dados são do Google Maps do dia: confirme horário e telefone com o dono antes de pôr no ar.
 
+## Confere se deu certo
+
+No fim, passe por esta lista:
+- [ ] A tabela da Etapa 1 tem a conta: quantos abriu, quantos sem site, só link e com site. Se não: rode o prompt 1 de novo.
+- [ ] O bloco da Etapa 2 tem "não aparece na ficha" no que faltou, sem nada inventado. Se não: refaça o prompt 2.
+- [ ] `site-<nome>.html` existe, abre, nada fica cortado em 390 px, e o botão de ligar ou do WhatsApp usa o telefone da ficha. Se não: corrija e tire o print de novo.
+- [ ] O site só tem prato, preço e avaliação que estão no bloco da Etapa 2. Se não: tire o que estiver a mais.
+- [ ] Nada foi publicado em domínio com o nome do negócio. Se não: tire do ar até o dono concordar.
+
+Quer que o Claude confira por você? Com a skill instalada, escreva `confere a skill site-pra-negocio`. Ele responde "TUDO CERTO" ou diz o que falta e o que fazer. Ele nunca pede senha nem chave na conversa.
+
 ## E o próximo passo
 Fazer site pra quem não tem é um jeito de pôr o Claude pra trabalhar pra você. O meu é outro: foi com o Claude que eu criei o Seu João, um senhor que não existe e posta vídeo todo dia sem eu aparecer. [Gravei uma aula mostrando como ele foi montado do zero.](https://tutorialdaia.site/aula/?utm_source=github&utm_medium=skill&utm_campaign=site-pra-negocio)

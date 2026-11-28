@@ -32,4 +32,5 @@ No Codex e em outros agentes que leem `AGENTS.md`: copie a pasta do mesmo jeito 
 Não precisa abrir sessão nova pra começar: leia agora `.claude/skills/<skill>/SKILL.md` e siga do passo 1, nesta mesma conversa, com o que ele já escreveu na mensagem.
 
 ## 6. Fechar
-Apague a cópia temporária (`rm -rf "${TMPDIR:-/tmp}/skills-joaopedroiaa"`) e diga numa mensagem curta: o que ficou instalado, em qual pasta, e a frase que ele digita da próxima vez pra usar de novo (está no começo do SKILL.md, em "Como chamar").
+Antes, rode a seção "No fim: confere se deu certo" do `SKILL.md` da skill e mostre a linha que ela dá (`TUDO CERTO: ...` ou `FALTA: ... → ...`). Ela não pede senha nem chave.
+Apague a cópia temporária (`rm -rf "${TMPDIR:-/tmp}/skills-joaopedroiaa"`) e diga numa mensagem curta: o que ficou instalado, em qual pasta, a frase que ele digita da próxima vez pra usar de novo (está no começo do SKILL.md, em "Como chamar") e a frase pra conferir de novo: "confere a skill <skill>".

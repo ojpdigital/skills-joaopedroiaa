@@ -55,6 +55,16 @@ Sentaram 4: Gary Halbert, Alex Hormozi, Gary Vaynerchuk e Seth Godin.
 
 Lembrete que a própria skill dá: é simulação baseada no que eles escreveram, não a opinião real deles.
 
+## Confere se deu certo
+
+No fim, passe por esta lista:
+- [ ] `ls .claude/skills` mostra as skills do marketingskills (ex.: `copywriting`, `marketing-plan`). Se não: refaça o Passo 2.
+- [ ] O problema, o produto, o preço e o cliente estão anotados. Se não: pergunte o que faltar, uma pergunta de cada vez.
+- [ ] A entrega tem 1 linha por conselheiro, onde eles discordaram, o plano de amanhã em até 5 passos e o sinal de parada. Se não: complete o Passo 4.
+- [ ] O aviso de que é simulação foi dado. Se não: diga.
+
+Quer que o Claude confira por você? Com a skill instalada, escreva `confere a skill time-de-marketing`. Ele responde "TUDO CERTO" ou diz o que falta e o que fazer. Ele nunca pede senha nem chave na conversa.
+
 ## E o próximo passo
 
 Foi com o Claude também que eu criei o Seu João, um senhor que não existe e posta vídeo todo dia sem eu aparecer. Se você quer ver como um personagem feito com IA vira um negócio de verdade, [eu mostro na aula](https://tutorialdaia.site/aula/?utm_source=github&utm_medium=skill&utm_campaign=time-de-marketing).

@@ -37,5 +37,15 @@ No Codex: `/plugins`, busque "superpowers" e instale. No Cursor: `/add-plugin su
 ## Bom saber
 - Uma parte opcional (o companheiro visual do brainstorming) carrega o logo do autor de um site dele, com a versão do plugin e nada do seu projeto. Pra desligar, acrescente no `~/.claude/settings.json`: `"env": { "SUPERPOWERS_DISABLE_TELEMETRY": "1" }`.
 
+## Confere se deu certo
+
+No fim, passe por esta lista:
+- [ ] `/plugin` (ou `claude plugin list` no terminal) mostra o `superpowers` ligado. Se não: refaça o Passo 2.
+- [ ] Numa sessão nova, um pedido pequeno começa com perguntas (brainstorming), não com código. Saiu codando: veja no `/plugin` se está ligado e, se não estiver, instale de novo.
+- [ ] Se ele desligou a telemetria: `~/.claude/settings.json` tem `SUPERPOWERS_DISABLE_TELEMETRY` e `python3 -m json.tool` não dá erro. Se não: corrija o arquivo.
+- [ ] Ele tem a frase pra começar o próximo projeto. Se não: passe a frase.
+
+Quer que o Claude confira por você? Com a skill instalada, escreva `confere a skill plugin-superpowers`. Ele responde "TUDO CERTO" ou diz o que falta e o que fazer. Ele nunca pede senha nem chave na conversa.
+
 ## O próximo passo
 O Superpowers faz o Claude trabalhar como um time. Foi com esse mesmo Claude que eu criei o Seu João, um senhor que não existe e posta vídeo todo dia sem eu aparecer. [Gravei uma aula mostrando como ele foi montado do zero.](https://tutorialdaia.site/aula/?utm_source=github&utm_medium=skill&utm_campaign=plugin-superpowers)

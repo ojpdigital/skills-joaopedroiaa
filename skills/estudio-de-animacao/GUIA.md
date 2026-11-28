@@ -41,5 +41,16 @@ python3 -m venv ~/.earshot && ~/.earshot/bin/pip install "earshot @ git+https://
 - O autor do Opuscar diz que os estilos saem melhor com o Claude no esforço alto (digite `/effort high`), que gasta mais do limite do seu plano.
 - Algumas funções extras do Blender MCP (modelos prontos da Sketchfab, Hyper3D) usam chave de serviço próprio. O básico roda sem nada pago.
 
+## Confere se deu certo
+
+No fim, passe por esta lista:
+- [ ] `claude plugin list` mostra o `lemo-opuscar` (e o `earshot`, se ele instalou). Se não: refaça os Passos 2 e 3.
+- [ ] O Earshot do ambiente responde (`~/.earshot/bin/earshot --help`) e o `whoosh.wav` existe. Se não: refaça o Passo 3.
+- [ ] `ffmpeg -version` responde. Se não: instale pelo Passo 1, com o "sim" dele.
+- [ ] Se tem Blender: `claude mcp list` mostra `blender`, a aba BlenderMCP diz conectado e `ls .claude/skills` mostra as skills do Blender. Se não: refaça o Passo 4.
+- [ ] O vídeo do Passo 5 existe e o `ffprobe` mostra a duração. Se não: peça o filme de novo e diga em que passo ele parou.
+
+Quer que o Claude confira por você? Com a skill instalada, escreva `confere a skill estudio-de-animacao`. Ele responde "TUDO CERTO" ou diz o que falta e o que fazer. Ele nunca pede senha nem chave na conversa.
+
 ## O próximo passo
 Com isso você faz o vídeo sem abrir editor. O que eu faço é dar um passo além: o vídeo nem precisa de mim. Foi com o Claude que eu criei o Seu João, um senhor que não existe e posta vídeo todo dia. [Gravei uma aula mostrando como ele foi montado do zero.](https://tutorialdaia.site/aula/?utm_source=github&utm_medium=skill&utm_campaign=estudio-de-animacao)

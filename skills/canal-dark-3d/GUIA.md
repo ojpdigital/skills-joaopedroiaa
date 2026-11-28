@@ -188,5 +188,16 @@ Em cada Short:
 - Nada de sangue, ferimento ou pessoa real. Se o personagem fica dentro de algo fechado (caixa, barril, armário), ponha "NÃO TENTE EM CASA" na tela: criança imita.
 - Marque que tem conteúdo feito com IA quando a plataforma pedir.
 
+## Confere se deu certo
+
+No fim, passe por esta lista:
+- [ ] A pasta `short-<titulo-curto>/` tem `ideias.md`, `roteiro.md`, `cenas.md` e `narracao.md`, e o `rotina.md` está na pasta de cima (no site, os blocos foram entregues). Se não: rode o prompt do passo que falta.
+- [ ] Toda fase do roteiro falha de um jeito que se vê. Se não: refaça o prompt 2.
+- [ ] A capa "X VS Y" está escrita e a narração fecha com a pergunta do próximo desafio. Se não: refaça os prompts 4 e 5.
+- [ ] Nada copiado do canal de exemplo (ideia, título, personagem). Se não: troque o que estiver igual.
+- [ ] O "NÃO TENTE EM CASA" está nas cenas que pedem. Se não: acrescente.
+
+Quer que o Claude confira por você? Com a skill instalada, escreva `confere a skill canal-dark-3d`. Ele responde "TUDO CERTO" ou diz o que falta e o que fazer. Ele nunca pede senha nem chave na conversa.
+
 ## O próximo passo
 Aqui você ainda anima e monta cada vídeo. O passo seguinte é o vídeo nem precisar de você: foi assim que eu criei o Seu João, um senhor que não existe e posta vídeo todo dia sem eu aparecer. [Gravei uma aula mostrando como ele foi montado do zero.](https://tutorialdaia.site/aula/?utm_source=github&utm_medium=skill&utm_campaign=canal-dark-3d)

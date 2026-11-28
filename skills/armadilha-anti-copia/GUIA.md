@@ -42,5 +42,16 @@ Rode os seus testes de novo depois do `--apply`, antes de publicar.
 - "Queimar os tokens de quem copia" é estimativa do próprio BLA; ele não garante que ninguém copie.
 - Use só no que é seu.
 
+## Confere se deu certo
+
+No fim, passe por esta lista:
+- [ ] `bla-antes.txt` existe, com as 3 a 5 entradas e a saída de cada uma. Se não: refaça o Passo 2.
+- [ ] `.bla-hardened/` existe e `npx bla-agents verify .bla-hardened` passa. Se não: refaça o Passo 3.
+- [ ] A tabela do Passo 4 está toda "igual". Alguma diferente: não aplique; mostre qual entrada mudou.
+- [ ] Se aplicou: os testes dele passam depois do `--apply`. Falhou: `npx bla-agents harden . --restore` e avise.
+- [ ] Nenhuma chave de API de verdade no que vai ser publicado (procure por `sk-`, `AKIA`, `api_key`, sem mostrar o valor na conversa). Achou: diga o arquivo e a linha, e que a chave sai do app e fica no servidor.
+
+Quer que o Claude confira por você? Com a skill instalada, escreva `confere a skill armadilha-anti-copia`. Ele responde "TUDO CERTO" ou diz o que falta e o que fazer. Ele nunca pede senha nem chave na conversa.
+
 ## O próximo passo
 Proteger o app é defesa. O que eu uso a IA pra fazer de verdade é trabalhar sem eu aparecer: foi com o Claude que eu criei o Seu João, um senhor que não existe e posta vídeo todo dia. [Gravei uma aula mostrando como ele foi montado do zero.](https://tutorialdaia.site/aula/?utm_source=github&utm_medium=skill&utm_campaign=armadilha-anti-copia)

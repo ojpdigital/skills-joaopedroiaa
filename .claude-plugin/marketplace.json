@@ -11,7 +11,7 @@
       "name": "organizar-galeria",
       "source": "./",
       "strict": false,
-      "version": "1.0.0",
+      "version": "1.1.0",
       "description": "Organiza milhares de fotos em pastas por assunto, com tags e duplicadas, sem mover nem apagar nada.",
       "skills": [
         "./skills/organizar-galeria"
@@ -21,7 +21,7 @@
       "name": "cortes-virais",
       "source": "./",
       "strict": false,
-      "version": "1.0.0",
+      "version": "1.1.0",
       "description": "Acha os 5 melhores cortes de um vídeo longo do YouTube, com início, fim, título e gancho.",
       "skills": [
         "./skills/cortes-virais"
@@ -31,7 +31,7 @@
       "name": "design-fino",
       "source": "./",
       "strict": false,
-      "version": "1.0.0",
+      "version": "1.1.0",
       "description": "As 10 regras que deixam qualquer tela feita por IA com cara de produto profissional.",
       "skills": [
         "./skills/design-fino"
@@ -41,7 +41,7 @@
       "name": "email-infinito",
       "source": "./",
       "strict": false,
-      "version": "1.0.0",
+      "version": "1.1.0",
       "description": "Infinitos e-mails num Gmail só, com filtros prontos que separam tudo sozinho.",
       "skills": [
         "./skills/email-infinito"
@@ -51,7 +51,7 @@
       "name": "validar-ideia",
       "source": "./",
       "strict": false,
-      "version": "1.0.0",
+      "version": "1.1.0",
       "description": "Testa uma ideia de negócio antes de você gastar tempo e dinheiro com ela.",
       "skills": [
         "./skills/validar-ideia"
@@ -61,7 +61,7 @@
       "name": "time-de-marketing",
       "source": "./",
       "strict": false,
-      "version": "1.0.0",
+      "version": "1.1.0",
       "description": "Um time de marketing inteiro dentro do Claude: copy, SEO, anúncio, e-mail e conselho de estratégia.",
       "skills": [
         "./skills/time-de-marketing"
@@ -71,7 +71,7 @@
       "name": "claude-do-seu-jeito",
       "source": "./",
       "strict": false,
-      "version": "1.0.0",
+      "version": "1.1.0",
       "description": "O Claude aprende quem você é, monta o seu segundo cérebro e cria a sua primeira skill.",
       "skills": [
         "./skills/claude-do-seu-jeito"
@@ -81,7 +81,7 @@
       "name": "desmontar-viral",
       "source": "./",
       "strict": false,
-      "version": "1.0.0",
+      "version": "1.1.0",
       "description": "Desmonta um vídeo viral em gancho, cenas, falas e o porquê de ter funcionado.",
       "skills": [
         "./skills/desmontar-viral"
@@ -91,7 +91,7 @@
       "name": "ia-no-celular",
       "source": "./",
       "strict": false,
-      "version": "1.0.0",
+      "version": "1.1.0",
       "description": "Roda uma IA no seu celular, sem internet e de graça, escolhendo o modelo pela memória do aparelho.",
       "skills": [
         "./skills/ia-no-celular"
@@ -101,7 +101,7 @@
       "name": "video-estilo-vox",
       "source": "./",
       "strict": false,
-      "version": "1.0.0",
+      "version": "1.1.0",
       "description": "Faz vídeo explicativo animado no estilo Vox a partir de um roteiro, renderizado em mp4.",
       "skills": [
         "./skills/video-estilo-vox"
@@ -111,7 +111,7 @@
       "name": "html-no-lugar-de-markdown",
       "source": "./",
       "strict": false,
-      "version": "1.0.0",
+      "version": "1.1.0",
       "description": "Faz o Claude entregar relatório, plano e comparação em página HTML bonita em vez de texto corrido.",
       "skills": [
         "./skills/html-no-lugar-de-markdown"
@@ -121,7 +121,7 @@
       "name": "armadilha-anti-copia",
       "source": "./",
       "strict": false,
-      "version": "1.0.0",
+      "version": "1.1.0",
       "description": "Protege o seu site ou app contra cópia por IA com armadilhas que não mudam nada pro usuário.",
       "skills": [
         "./skills/armadilha-anti-copia"
@@ -131,7 +131,7 @@
       "name": "site-pra-negocio",
       "source": "./",
       "strict": false,
-      "version": "1.0.0",
+      "version": "1.1.0",
       "description": "Acha no Google Maps negócio bem avaliado sem site e gera o site pronto dele num arquivo HTML, pra mostrar pro dono.",
       "skills": [
         "./skills/site-pra-negocio"
@@ -141,7 +141,7 @@
       "name": "achar-clientes",
       "source": "./",
       "strict": false,
-      "version": "1.0.0",
+      "version": "1.1.0",
       "description": "Monta a sua primeira lista de clientes com o Sellbird, de graça, e deixa todo e-mail esperando a sua aprovação.",
       "skills": [
         "./skills/achar-clientes"
@@ -151,7 +151,7 @@
       "name": "estudio-de-animacao",
       "source": "./",
       "strict": false,
-      "version": "1.0.0",
+      "version": "1.1.0",
       "description": "Instala as 3 skills grátis que viram o Claude Code num estúdio de animação (Lemo Opuscar, Blender Skills e Earshot) e faz o seu primeiro vídeo animado.",
       "skills": [
         "./skills/estudio-de-animacao"
@@ -161,7 +161,7 @@
       "name": "plugin-superpowers",
       "source": "./",
       "strict": false,
-      "version": "1.0.0",
+      "version": "1.1.0",
       "description": "Instala o Superpowers, o plugin grátis que faz o Claude perguntar antes, mostrar o plano em partes e só andar com o seu ok.",
       "skills": [
         "./skills/plugin-superpowers"
@@ -171,7 +171,7 @@
       "name": "personagem-com-ia",
       "source": "./",
       "strict": false,
-      "version": "1.0.0",
+      "version": "1.1.0",
       "description": "A ficha e os prompts pra criar um personagem de IA que posta vídeo todo dia no seu lugar, com rosto e voz sempre iguais e roteiro a partir de um viral do seu nicho.",
       "skills": [
         "./skills/personagem-com-ia"
@@ -181,7 +181,7 @@
       "name": "economizar-tokens",
       "source": "./",
       "strict": false,
-      "version": "1.0.0",
+      "version": "1.1.0",
       "description": "Liga o modo oficial advisor do Claude Code (Sonnet trabalha, Opus aconselha nas partes difíceis) e põe os subagentes no Haiku, pro limite do plano durar mais.",
       "skills": [
         "./skills/economizar-tokens"
@@ -191,7 +191,7 @@
       "name": "recriar-qualquer-coisa",
       "source": "./",
       "strict": false,
-      "version": "1.0.0",
+      "version": "1.1.0",
       "description": "Instala o Craft Anything, que estuda um site, jogo ou app e faz o Claude Code montar a sua versão, conferindo com o original até ficar parecido.",
       "skills": [
         "./skills/recriar-qualquer-coisa"
@@ -201,7 +201,7 @@
       "name": "canal-dark-3d",
       "source": "./",
       "strict": false,
-      "version": "1.0.0",
+      "version": "1.1.0",
       "description": "Monta o seu Short de canal dark em animação 3D no formato \"X vs Y\": 10 ideias de desafio de sobrevivência, o roteiro em fases (cada fase falha e a próxima melhora), as cenas em corte com as etiquetas, a narração curta e a pergunta do próximo desafio que fecha o loop.",
       "skills": [
         "./skills/canal-dark-3d"
@@ -211,7 +211,7 @@
       "name": "virality",
       "source": "./",
       "strict": false,
-      "version": "1.0.0",
+      "version": "1.1.0",
       "description": "A skill virality do Jake Schincariol (MIT) em português: acha o que está viralizando no seu nicho, transforma as perguntas dos seus clientes em roteiro viral com o gancho medido e grava com o seu clone na Avatrix.",
       "skills": [
         "./skills/virality"
@@ -221,7 +221,7 @@
       "name": "melhores-plugins-claude",
       "source": "./",
       "strict": false,
-      "version": "1.0.0",
+      "version": "1.1.0",
       "description": "Mostra os 25 melhores plugins, skills e conectores grátis de Claude Code no GitHub (conferidos ao vivo), recomenda 2 ou 3 pro projeto do usuário e instala só o que ele aprovar.",
       "skills": [
         "./skills/melhores-plugins-claude"
@@ -231,7 +231,7 @@
       "name": "reuniao-no-claude",
       "source": "./",
       "strict": false,
-      "version": "1.0.0",
+      "version": "1.1.0",
       "description": "Guia pra instalar o Yogurt (alternativa aberta e grátis ao Granola, sem robô na chamada), ligar transcrição em português, conectar o MCP local no Claude e usar 9 prompts prontos de pós-reunião.",
       "skills": [
         "./skills/reuniao-no-claude"

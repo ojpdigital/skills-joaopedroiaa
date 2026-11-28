@@ -64,6 +64,17 @@ Funciona pra qualquer assunto: explicação de produto, vídeo de vendas, notíc
 - Ela não entra na sua conta, não posta e não manda mensagem. Quem posta é você.
 - O original, em inglês: [github.com/Jakeschincariol/master-skills](https://github.com/Jakeschincariol/master-skills). O que eu mudei está no `CREDITOS.md`.
 
+## Confere se deu certo
+
+No fim, passe por esta lista:
+- [ ] `virality/<slug>/roteiro.md` existe no formato do `templates/script.md`, com FALA, TELA e IMAGEM em cada batida. Se não: refaça o Passo 6.
+- [ ] O gancho passou pelo `hookscore.py` e a fala pelo `speech.py`, com os números no recibo. Se não: rode as duas ferramentas (no site, diga que fez a conta de cabeça).
+- [ ] O `detect.py` rodou no texto limpo do `humanize.py`. Se não: rode os dois.
+- [ ] A palavra do pedido está falada, na tela e na 1ª linha da legenda, e não sobrou marcador `{{...}}`. Se não: preencha o que falta.
+- [ ] Se gerou na Avatrix: cada gasto teve o preço antes e o "sim" dele, e o vídeo foi entregue. Se não: veja `references/avatrix.md`; a conexão ele liga na tela dele, sem colar chave na conversa.
+
+Quer que o Claude confira por você? Com a skill instalada, escreva `confere a skill virality`. Ele responde "TUDO CERTO" ou diz o que falta e o que fazer. Ele nunca pede senha nem chave na conversa.
+
 ## O próximo passo
 Foi na Avatrix que eu criei o Seu João, um senhor que não existe e posta
 vídeo todo dia sem eu aparecer. [Gravei uma aula mostrando como ele foi montado do zero.](https://tutorialdaia.site/aula/?utm_source=github&utm_medium=skill&utm_campaign=virality)

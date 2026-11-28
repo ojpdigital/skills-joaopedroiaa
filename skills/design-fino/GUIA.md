@@ -87,6 +87,17 @@ Atenção: o branco DENTRO do produto (rótulo) também tinge. Serve pra produto
 - `vh` = `lvh` (viewport grande; a barra que aparece cobre o conteúdo) e `dvh` acompanha a barra, https://developer.mozilla.org/en-US/docs/Web/CSS/length
 - `mix-blend-mode` e `mask-image`: testados no Chrome (fotos 06 e 10). Raio concêntrico é regra de desenho, não de navegador: a prova é a foto 01.
 
+## Confere se deu certo
+
+No fim, passe por esta lista:
+- [ ] A revisão tem, pra cada uma das 10 regras, o arquivo e a linha ou "ok". Se não: refaça o Passo 2.
+- [ ] Cada regra que ele aprovou está no arquivo (mostre a linha). Se não: aplique a que faltou.
+- [ ] O projeto ainda roda: o build passa ou a página abre sem erro. Quebrou: desfaça a última mudança e avise.
+- [ ] A tela foi vista no claro, no escuro e no tamanho de celular, ou ele recebeu a lista das telas pra abrir. Se não: refaça o Passo 4.
+- [ ] Se ele quis deixar fixo: o bloco do `REGRAS-PRO-AGENTE.md` está no `CLAUDE.md` ou no `AGENTS.md`. Se não: refaça o Passo 5.
+
+Quer que o Claude confira por você? Com a skill instalada, escreva `confere a skill design-fino`. Ele responde "TUDO CERTO" ou diz o que falta e o que fazer. Ele nunca pede senha nem chave na conversa.
+
 ## O próximo passo
 
 Foi com esse mesmo Claude que eu criei o Seu João, um senhor que não existe e que posta todo dia sem eu aparecer. [Gravei a aula mostrando na tela como eu montei o personagem do zero.](https://tutorialdaia.site/aula/?utm_source=github&utm_medium=skill&utm_campaign=design-fino)

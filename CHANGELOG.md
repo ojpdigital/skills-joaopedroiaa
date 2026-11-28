@@ -1,5 +1,10 @@
 # O que mudou
 
+## 1.8.0 (28/11/2026)
+- Todas as 23 skills fecham com uma conferência: "No fim: confere se deu certo". O Claude passa por 4 a 6 pontos daquela skill e responde numa linha só: "TUDO CERTO: ..." ou "FALTA: ... → o que fazer". Pra conferir de novo depois, é só escrever "confere a skill <nome>". A conferência nunca pede senha, chave ou código na conversa e não gasta nada.
+- Cada GUIA.md ganhou a mesma lista, pra quem faz à mão.
+- O INSTALL.md manda rodar a conferência antes de fechar. Cada skill passou pra versão 1.1.0 (o Claude Code entrega a atualização sozinho).
+
 ## 1.7.0 (28/11/2026)
 - Skill nova melhores-plugins-claude (palavra LISTA): os 25 melhores plugins, skills e conectores MCP grátis pro Claude Code no GitHub, conferidos ao vivo, com recomendação de 2 ou 3 pro projeto e comandos prontos.
 - Skill nova reuniao-no-claude (palavra REUNIÃO): guia pra instalar o Yogurt (grava chamadas no Meet, Teams e Zoom sem robô, de graça e local), ativar o modo português, ligar o servidor MCP no Claude e rodar 9 prompts prontos de pós-reunião.

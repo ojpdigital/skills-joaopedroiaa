@@ -52,6 +52,16 @@ Dica: rode primeiro com `--quick` (20 compradores). Os 100 são 100 chamadas de 
 
 Cuidado (o próprio painel avisa): cliente simulado não é cliente. Serve pra achar a objeção antes de gastar, não pra prever venda. O Claude sugeriu, no fim do meu teste, confirmar com 3 a 5 pessoas de verdade.
 
+## Confere se deu certo
+
+No fim, passe por esta lista:
+- [ ] `ls .claude/skills` mostra as `founder-*`. Se não: refaça o Passo 2.
+- [ ] A pasta `founder/` tem o que o board e o consumer escreveram. Se não: rode de novo a que parou.
+- [ ] A entrega tem as notas do conselho, quantos compradores simulados toparam, a objeção que mais travou e o próximo teste com gente de verdade. Se não: complete o Passo 4.
+- [ ] O modo cheio (100 compradores) só rodou se ele disse "sim". Se não: se rodou sem o sim, avise o quanto gastou do limite.
+
+Quer que o Claude confira por você? Com a skill instalada, escreva `confere a skill validar-ideia`. Ele responde "TUDO CERTO" ou diz o que falta e o que fazer. Ele nunca pede senha nem chave na conversa.
+
 ## E o próximo passo
 
 Foi com o Claude também que eu criei o Seu João, um senhor que não existe e posta vídeo todo dia sem eu aparecer. Se você quer ver como um personagem feito com IA vira um negócio de verdade, [eu mostro na aula](https://tutorialdaia.site/aula/?utm_source=github&utm_medium=skill&utm_campaign=validar-ideia).

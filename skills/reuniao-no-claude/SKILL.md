@@ -53,3 +53,19 @@ Assim que o MCP estiver ligado (ou colando uma transcrição exportada em Markdo
 ## O que foi conferido (28/11/2026)
 - Repositório oficial `FrigadeHQ/yogurt` (3.776★, MIT, versão `v0.3.82` de 27/11/2026), documentação completa (`README.md` e `docs/README.md`) e links diretos ativos no dia dos três instaladores (Mac DMG 182 MB, Windows EXE 423 MB, Linux AppImage 535 MB).
 - O que não foi testado na revisão desta skill: abertura do aplicativo desktop e gravação de chamada real (apenas documentação oficial e links dos instaladores foram conferidos). Se o usuário perguntar, avise com clareza.
+
+## No fim: confere se deu certo
+
+Antes do resumo de "No fim", confira o trabalho. Se ele escrever "confere a skill reuniao-no-claude" em outra hora, rode só esta conferência.
+Rode uma por uma, sem pedir senha, chave, token ou código na conversa: se algo depende de login ou chave, a pessoa faz isso na tela dela e você só confere se ficou pronto, sem mostrar valor nenhum. Nada pago nesta conferência.
+
+1. O Yogurt abre e grava um teste de 30 s com o microfone (ele faz e te diz). Não gravou: libere as permissões do Passo 2.
+2. Settings mostram Spoken language em Multi-language e Summary language em Portuguese. Se faltar: refaça o Passo 2.
+3. Claude Code: `claude mcp list` mostra `yogurt`; Claude Desktop: o `claude_desktop_config.json` é JSON válido, tem a entrada `yogurt` e a cópia `.bak` existe. Se faltar: refaça o Passo 3.
+4. O prompt 1 do Passo 4 responde com a reunião de teste. Não achou reunião: confira se o acesso está ligado em Settings > AI apps.
+5. Ele sabe cortar o acesso em Settings > AI apps. Se faltar: mostre onde.
+
+Feche com uma linha só:
+- `TUDO CERTO: o Yogurt gravando em português e as reuniões ligadas no Claude`
+- ou `FALTA: <o que faltou> → <o que fazer>`, uma linha por item que faltou.
+Diga também: "Pra conferir de novo depois, é só escrever: confere a skill reuniao-no-claude".

@@ -97,3 +97,19 @@ Todos instalados no terminal com `claude plugin install <nome>@claude-plugins-of
 ## O que foi conferido (28/11/2026)
 - Os 25 repositórios/plugins acima existem na API pública do GitHub em 28/11/2026, com licenças e READMEs oficiais lidos no dia.
 - O que não foi rodado nos testes: instalação dos plugins externos numa sessão real (apenas os 25 repositórios, licenças e READMEs oficiais foram conferidos no dia; instale só os 2 ou 3 que servem pro projeto). Se o usuário perguntar, seja transparente sobre isso.
+
+## No fim: confere se deu certo
+
+Antes do resumo de "No fim", confira o trabalho. Se ele escrever "confere a skill melhores-plugins-claude" em outra hora, rode só esta conferência.
+Rode uma por uma, sem pedir senha, chave, token ou código na conversa: se algo depende de login ou chave, a pessoa faz isso na tela dela e você só confere se ficou pronto, sem mostrar valor nenhum. Nada pago nesta conferência.
+
+1. Ele recebeu 2 ou 3 recomendações, cada uma com o porquê pro projeto dele. Se faltar: refaça o Passo 2.
+2. Cada item instalado aparece em `claude plugin list` (ou em `claude mcp list`, nos conectores). Se faltar: refaça a instalação daquele item pelo README dele.
+3. No máximo 3 instalados de uma vez. Se faltar: pergunte qual ele quer tirar.
+4. Todo arquivo de configuração mexido tem a cópia `.bak` e `python3 -m json.tool` não dá erro. Se faltar: volte a cópia e refaça.
+5. Ele sabe que precisa fechar e abrir o Claude Code. Se faltar: avise.
+
+Feche com uma linha só:
+- `TUDO CERTO: <2 ou 3> plugins instalados e carregando no Claude Code`
+- ou `FALTA: <o que faltou> → <o que fazer>`, uma linha por item que faltou.
+Diga também: "Pra conferir de novo depois, é só escrever: confere a skill melhores-plugins-claude".

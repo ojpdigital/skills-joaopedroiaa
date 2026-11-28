@@ -68,5 +68,16 @@ Instala e roda pra mim a skill reuniao-no-claude do @joaopedroiaa: clona https:/
 - Os 3 links diretos de download ativos no dia (Mac DMG 182 MB, Windows EXE 423 MB, Linux AppImage 535 MB).
 - O que não foi testado ao vivo: abertura do aplicativo desktop e gravação de chamada real (documentação oficial e links dos instaladores conferidos no dia).
 
+## Confere se deu certo
+
+No fim, passe por esta lista:
+- [ ] O Yogurt abre e grava um teste de 30 s com o microfone (ele faz e te diz). Não gravou: libere as permissões do Passo 2.
+- [ ] Settings mostram Spoken language em Multi-language e Summary language em Portuguese. Se não: refaça o Passo 2.
+- [ ] Claude Code: `claude mcp list` mostra `yogurt`; Claude Desktop: o `claude_desktop_config.json` é JSON válido, tem a entrada `yogurt` e a cópia `.bak` existe. Se não: refaça o Passo 3.
+- [ ] O prompt 1 do Passo 4 responde com a reunião de teste. Não achou reunião: confira se o acesso está ligado em Settings > AI apps.
+- [ ] Ele sabe cortar o acesso em Settings > AI apps. Se não: mostre onde.
+
+Quer que o Claude confira por você? Com a skill instalada, escreva `confere a skill reuniao-no-claude`. Ele responde "TUDO CERTO" ou diz o que falta e o que fazer. Ele nunca pede senha nem chave na conversa.
+
 ## O próximo passo
 Foi ligando ferramentas abertas assim com o Claude que eu montei o Seu João, um senhor que não existe e posta vídeo todo dia sem eu aparecer. [Gravei uma aula mostrando como ele foi montado do zero.](https://tutorialdaia.site/aula/?utm_source=github&utm_medium=skill&utm_campaign=reuniao-no-claude)

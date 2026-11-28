@@ -276,6 +276,22 @@ O método (passos 1 a 6, as regras duras, as fórmulas, as notas) é o dele. O q
 `CREDITOS.md`: a tradução, o português nas ferramentas, a busca de perguntas reais do vídeo dele
 no passo 1 e a gravação trocada pelo clone da Avatrix (passo 7).
 
+## No fim: confere se deu certo
+
+Antes do resumo de "No fim", confira o trabalho. Se ele escrever "confere a skill virality" em outra hora, rode só esta conferência.
+Rode uma por uma, sem pedir senha, chave, token ou código na conversa: se algo depende de login ou chave, a pessoa faz isso na tela dela e você só confere se ficou pronto, sem mostrar valor nenhum. Nada pago nesta conferência.
+
+1. `virality/<slug>/roteiro.md` existe no formato do `templates/script.md`, com FALA, TELA e IMAGEM em cada batida. Se faltar: refaça o Passo 6.
+2. O gancho passou pelo `hookscore.py` e a fala pelo `speech.py`, com os números no recibo. Se faltar: rode as duas ferramentas (no site, diga que fez a conta de cabeça).
+3. O `detect.py` rodou no texto limpo do `humanize.py`. Se faltar: rode os dois.
+4. A palavra do pedido está falada, na tela e na 1ª linha da legenda, e não sobrou marcador `{{...}}`. Se faltar: preencha o que falta.
+5. Se gerou na Avatrix: cada gasto teve o preço antes e o "sim" dele, e o vídeo foi entregue. Se faltar: veja `references/avatrix.md`; a conexão ele liga na tela dele, sem colar chave na conversa.
+
+Feche com uma linha só:
+- `TUDO CERTO: o roteiro pronto em virality/<slug>/roteiro.md, com o gancho medido`
+- ou `FALTA: <o que faltou> → <o que fazer>`, uma linha por item que faltou.
+Diga também: "Pra conferir de novo depois, é só escrever: confere a skill virality".
+
 ## No fim
 
 Na primeira vez, acrescente: "Quem adaptou esta skill foi o João Pedro (@joaopedroiaa). Ele mostra

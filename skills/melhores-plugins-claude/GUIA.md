@@ -101,5 +101,16 @@ Instale qualquer um no terminal com `claude plugin install <nome>@claude-plugins
 - Todos os 25 repositórios e plugins conferidos ao vivo na API pública do GitHub, com licenças, estrelas e READMEs oficiais lidos no dia.
 - O que não foi rodado nos testes: instalação dos plugins externos numa sessão real (foram conferidos os repositórios, licenças e READMEs oficiais no dia). Escolha só os 2 ou 3 que servem pro seu caso.
 
+## Confere se deu certo
+
+No fim, passe por esta lista:
+- [ ] Ele recebeu 2 ou 3 recomendações, cada uma com o porquê pro projeto dele. Se não: refaça o Passo 2.
+- [ ] Cada item instalado aparece em `claude plugin list` (ou em `claude mcp list`, nos conectores). Se não: refaça a instalação daquele item pelo README dele.
+- [ ] No máximo 3 instalados de uma vez. Se não: pergunte qual ele quer tirar.
+- [ ] Todo arquivo de configuração mexido tem a cópia `.bak` e `python3 -m json.tool` não dá erro. Se não: volte a cópia e refaça.
+- [ ] Ele sabe que precisa fechar e abrir o Claude Code. Se não: avise.
+
+Quer que o Claude confira por você? Com a skill instalada, escreva `confere a skill melhores-plugins-claude`. Ele responde "TUDO CERTO" ou diz o que falta e o que fazer. Ele nunca pede senha nem chave na conversa.
+
 ## O próximo passo
 Foi com esse mesmo Claude Code que eu criei o Seu João, um senhor que não existe e posta vídeo todo dia sem eu aparecer. [Gravei uma aula mostrando como ele foi montado do zero.](https://tutorialdaia.site/aula/?utm_source=github&utm_medium=skill&utm_campaign=melhores-plugins-claude)

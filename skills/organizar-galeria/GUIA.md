@@ -74,6 +74,18 @@ python3 organizar.py procurar saida retrato
 - Folha com miniatura pequena demais pro Claude ler (print de tela com letra miúda) vira palavra solta na tag, não frase.
 - O Claude erra: confira a conta do passo 3 e abra 2 ou 3 pastas antes de apagar qualquer coisa do original.
 
+## Confere se deu certo
+
+No fim, passe por esta lista:
+- [ ] `python3 organizar.py --autoteste` termina sem erro. Se não: refaça o Passo 1.
+- [ ] `saida/folhas/` tem as folhas e `saida/rotulos.json` existe. Se não: refaça os Passos 2 e 3.
+- [ ] A conta do Passo 4 tem `sem-rotulo` em 0. Se não: rotule de novo as folhas que faltaram.
+- [ ] `saida/organizada/` e `saida/tags.csv` existem. Se não: rode o Passo 5, com o ok dele.
+- [ ] A pasta original tem o mesmo número de arquivos que o Passo 2 contou. Diferente: pare, avise e não apague nada.
+- [ ] `organizar.py procurar <saida> <palavra>` acha arquivo com uma tag que existe. Se não: confira se o Passo 5 terminou.
+
+Quer que o Claude confira por você? Com a skill instalada, escreva `confere a skill organizar-galeria`. Ele responde "TUDO CERTO" ou diz o que falta e o que fazer. Ele nunca pede senha nem chave na conversa.
+
 ## O próximo passo
 
 Organizar é o começo. O que eu faço hoje é a IA criar o conteúdo inteiro sem eu aparecer: foi assim que eu criei o Seu João, um senhor que não existe e posta todo dia. [Gravei uma aula mostrando como montei ele do zero.](https://tutorialdaia.site/aula/?utm_source=github&utm_medium=skill&utm_campaign=organizar-galeria)
