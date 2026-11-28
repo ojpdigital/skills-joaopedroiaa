@@ -256,6 +256,36 @@
       "skills": [
         "./skills/equipe-de-ia"
       ]
+    },
+    {
+      "name": "anuncio-com-criador",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "O post de outro criador do seu nicho vira anúncio de parceria pelo painel de criadores da Meta: os filtros que mostram só o que pode virar anúncio, o pedido de permissão e a mensagem pronta pra propor a parceria.",
+      "skills": [
+        "./skills/anuncio-com-criador"
+      ]
+    },
+    {
+      "name": "motor-de-conteudo",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "O motor de conteúdo em 5 montagens no Claude: dossiê do tom de voz com a extensão Claude in Chrome, radar de pautas com tarefa agendada, roteirista, editor de vídeo e painel dos números, com o pedido pronto pra colar em cada uma.",
+      "skills": [
+        "./skills/motor-de-conteudo"
+      ]
+    },
+    {
+      "name": "fazenda-de-celular",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Fazenda de celulares virtuais na nuvem (GeeLark) comandada pelo Claude pelo servidor MCP: cria, renomeia e liga os celulares por uma frase, com o passo a passo, os usos e os cuidados.",
+      "skills": [
+        "./skills/fazenda-de-celular"
+      ]
     }
   ]
 }

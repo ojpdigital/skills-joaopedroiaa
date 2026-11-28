@@ -29,6 +29,9 @@ As skills que eu entrego no Instagram, prontas pra usar. Você cola uma mensagem
 | REUNIÃO | [reuniao-no-claude](skills/reuniao-no-claude) | Instala o Yogurt (grava reunião sem robô, grátis e local), liga o português, conecta o MCP no Claude e traz 9 prompts prontos de pós-reunião | [GUIA](skills/reuniao-no-claude/GUIA.md) |
 | CONSELHO | [conselho](skills/conselho) | O Claude para de concordar com tudo: 5 conselheiros, revisão às cegas e um veredito com o próximo passo | [GUIA](skills/conselho/GUIA.md) |
 | EQUIPE | [equipe-de-ia](skills/equipe-de-ia) | A empresa de uma pessoa só: 15 funcionários de IA em 3 partes, o que cada um faz, e o primeiro montado em 15 minutos | [GUIA](skills/equipe-de-ia/GUIA.md) |
+| CREATOR | [anuncio-com-criador](skills/anuncio-com-criador) | O post de outro criador do seu nicho vira anúncio de parceria pelo painel de criadores da Meta: os filtros, o pedido de permissão e a mensagem pronta pra propor a parceria | [GUIA](skills/anuncio-com-criador/GUIA.md) |
+| MOTOR | [motor-de-conteudo](skills/motor-de-conteudo) | As 5 montagens no Claude: dossiê do seu tom de voz, radar de pautas, roteirista, editor de vídeo e painel dos números, com o pedido pronto pra colar em cada uma | [GUIA](skills/motor-de-conteudo/GUIA.md) |
+| FAZENDA | [fazenda-de-celular](skills/fazenda-de-celular) | Celulares virtuais na nuvem (GeeLark) comandados pelo Claude por uma frase: passo a passo, usos e cuidados | [GUIA](skills/fazenda-de-celular/GUIA.md) |
 
 ## O jeito mais fácil: cole uma mensagem no Claude
 

@@ -1,5 +1,10 @@
 # O que mudou
 
+## 1.11.0 (28/11/2026)
+- Skill nova anuncio-com-criador (palavra CREATOR): o post de outro criador vira anúncio de parceria pelo painel de criadores da Meta, com os filtros, o pedido de permissão e a mensagem pronta pra propor a parceria.
+- Skill nova motor-de-conteudo (palavra MOTOR): as 5 montagens no Claude (dossiê do tom de voz, radar de pautas, roteirista, editor de vídeo e painel dos números), com o pedido pronto pra colar em cada uma.
+- Skill nova fazenda-de-celular (palavra FAZENDA): celulares virtuais na nuvem (GeeLark) comandados pelo Claude pelo servidor MCP, com o passo a passo, os usos e os cuidados. Sem link de indicação.
+
 ## 1.10.0 (28/11/2026)
 - Skill nova equipe-de-ia (palavra EQUIPE): os 15 funcionários de IA da empresa de uma pessoa só, em 3 partes, e o primeiro montado com você em 15 minutos.
 
