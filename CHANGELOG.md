@@ -1,5 +1,9 @@
 # O que mudou
 
+## 1.12.0 (29/11/2026)
+- Skill nova historia-com-desenhinhos (palavra HISTÓRIA): o vídeo longo de canal dark com a história completa de um império ou época, com desenhinhos: plano em capítulos, roteiro, ficha visual, cenas com prompt de imagem, narração, capa e montagem grátis no computador. Sem Google Flow.
+- A palavra FICHA também entrega a skill personagem-com-ia.
+
 ## 1.11.0 (28/11/2026)
 - Skill nova anuncio-com-criador (palavra CREATOR): o post de outro criador vira anúncio de parceria pelo painel de criadores da Meta, com os filtros, o pedido de permissão e a mensagem pronta pra propor a parceria.
 - Skill nova motor-de-conteudo (palavra MOTOR): as 5 montagens no Claude (dossiê do tom de voz, radar de pautas, roteirista, editor de vídeo e painel dos números), com o pedido pronto pra colar em cada uma.

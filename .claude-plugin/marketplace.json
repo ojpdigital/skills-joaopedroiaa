@@ -286,6 +286,16 @@
       "skills": [
         "./skills/fazenda-de-celular"
       ]
+    },
+    {
+      "name": "historia-com-desenhinhos",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Vídeo longo de canal dark no formato a história completa de <império ou época> com desenhinhos: plano em capítulos, roteiro, ficha visual fixa, cenas com prompt de imagem, narração pronta pro gerador de voz, capa e montagem grátis com ffmpeg.",
+      "skills": [
+        "./skills/historia-com-desenhinhos"
+      ]
     }
   ]
 }

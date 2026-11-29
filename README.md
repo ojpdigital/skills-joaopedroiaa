@@ -20,7 +20,7 @@ As skills que eu entrego no Instagram, prontas pra usar. Você cola uma mensagem
 | CLIENTES | [achar-clientes](skills/achar-clientes) | Monta a sua primeira lista de clientes com o Sellbird, de graça, sem nenhum e-mail sair sem você aprovar | [GUIA](skills/achar-clientes/GUIA.md) |
 | ESTUDIO | [estudio-de-animacao](skills/estudio-de-animacao) | 3 skills grátis que viram o Claude Code num estúdio de animação: história, cenas, narração, música, 3D e efeito sonoro | [GUIA](skills/estudio-de-animacao/GUIA.md) |
 | PLUGIN | [plugin-superpowers](skills/plugin-superpowers) | O Superpowers: o Claude pergunta antes, mostra o plano em partes e só anda com o seu ok | [GUIA](skills/plugin-superpowers/GUIA.md) |
-| PERSONAGEM | [personagem-com-ia](skills/personagem-com-ia) | A ficha e os prompts pra criar um personagem de IA que posta vídeo todo dia no seu lugar, pro seu perfil ou o seu negócio | [GUIA](skills/personagem-com-ia/GUIA.md) |
+| PERSONAGEM / FICHA | [personagem-com-ia](skills/personagem-com-ia) | A ficha e os prompts pra criar um personagem de IA que posta vídeo todo dia no seu lugar, pro seu perfil ou o seu negócio | [GUIA](skills/personagem-com-ia/GUIA.md) |
 | TOKEN | [economizar-tokens](skills/economizar-tokens) | O modo oficial do Claude Code em que o Sonnet trabalha e o Opus só aconselha, com os subagentes no Haiku, pro limite durar mais | [GUIA](skills/economizar-tokens/GUIA.md) |
 | RECRIAR | [recriar-qualquer-coisa](skills/recriar-qualquer-coisa) | O Craft Anything: estuda um site, jogo ou app e o Claude Code monta a sua versão, conferindo com o original | [GUIA](skills/recriar-qualquer-coisa/GUIA.md) |
 | DARK | [canal-dark-3d](skills/canal-dark-3d) | Monta o seu Short de canal dark em 3D no formato "X vs Y": a ideia, o roteiro em fases, as cenas em corte com as etiquetas, a narração e a pergunta do próximo desafio | [GUIA](skills/canal-dark-3d/GUIA.md) |
@@ -32,6 +32,7 @@ As skills que eu entrego no Instagram, prontas pra usar. Você cola uma mensagem
 | CREATOR | [anuncio-com-criador](skills/anuncio-com-criador) | O post de outro criador do seu nicho vira anúncio de parceria pelo painel de criadores da Meta: os filtros, o pedido de permissão e a mensagem pronta pra propor a parceria | [GUIA](skills/anuncio-com-criador/GUIA.md) |
 | MOTOR | [motor-de-conteudo](skills/motor-de-conteudo) | As 5 montagens no Claude: dossiê do seu tom de voz, radar de pautas, roteirista, editor de vídeo e painel dos números, com o pedido pronto pra colar em cada uma | [GUIA](skills/motor-de-conteudo/GUIA.md) |
 | FAZENDA | [fazenda-de-celular](skills/fazenda-de-celular) | Celulares virtuais na nuvem (GeeLark) comandados pelo Claude por uma frase: passo a passo, usos e cuidados | [GUIA](skills/fazenda-de-celular/GUIA.md) |
+| HISTÓRIA | [historia-com-desenhinhos](skills/historia-com-desenhinhos) | O vídeo longo de canal dark "a história completa de <época> com desenhinhos": plano em capítulos, roteiro, ficha visual fixa, lista de cenas com prompt de imagem, narração pronta pra gravar, capa e montagem grátis | [GUIA](skills/historia-com-desenhinhos/GUIA.md) |
 
 ## O jeito mais fácil: cole uma mensagem no Claude
 

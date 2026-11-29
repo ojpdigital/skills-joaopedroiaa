@@ -1,0 +1,11 @@
+Teste 1 (29/11/2026): 3 imagens 1920x1080 de cor sólida + narracao-teste-1.mp3 (tom de 30 s), tempos 10/10/10, bash montar.sh
+stream|codec_name=h264|codec_type=video|width=1920|height=1080|r_frame_rate=25/1|duration=30.000000|nb_frames=750
+stream|codec_name=aac|codec_type=audio|r_frame_rate=0/0|duration=30.000000|nb_frames=1293
+format|duration=30.000000
+
+Teste 2: 2 blocos de 15 s juntados com os comandos JUNTAR + tempos 10/8/9 (soma 27 s, fim de linha do Windows), bash montar.sh narracao.mp3
+stream|codec_type=video|width=1920|height=1080|duration=30.000000
+stream|codec_type=audio|duration=30.000000
+format|duration=30.000000
+
+Teste 3: tempos.txt pedindo cena-004.png, que não existe -> o montar.sh para com 'Falta a imagem cenas/cena-004.png'
