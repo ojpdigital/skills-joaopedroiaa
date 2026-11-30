@@ -1,5 +1,8 @@
 # O que mudou
 
+## 1.17.0 (30/11/2026)
+- Skill nova livro-de-colorir (palavra LIVRO): o agente pra colar no Chat IA da Avatrix que monta o livro de colorir infantil com historinha (4 perguntas, história de 12 páginas, folha de personagens, 12 páginas e capa no GPT Image 2.5 1K a 4 créditos cada) e o passo a passo de montar e publicar na Amazon KDP com as regras oficiais de 30/11 (mínimo de 24 páginas, US$ 9,99 pra receber 60%, impressão de US$ 2,84, 2 títulos por semana, aviso de imagem de IA). Testado em 30/11 com 3 temas na Avatrix.
+
 ## 1.16.0 (30/11/2026)
 - Skill nova time-no-claude (palavra TIME): um chefe de gabinete no Claude Code que recebe todo pedido e chama quem resolve. São 6 funcionários (subagentes em .claude/agents/): roteirista do seu jeito, narrador com a sua voz clonada, editor de vídeo, caixa, atendimento e conferente. Toda entrega passa pelo conferente e para em "para aprovar": nada sai sem você escrever "aprovado". Instalação testada do zero em 30/11 numa pasta vazia.
 

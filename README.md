@@ -38,6 +38,7 @@ As skills que eu entrego no Instagram, prontas pra usar. Você cola uma mensagem
 | SINCERO | [claude-sincero](skills/claude-sincero) | A instrução que faz o Claude parar de concordar com tudo em toda conversa: começa pelo furo, marca o quanto tem certeza e diz "não sei", com os 3 testes pra ver se pegou | [GUIA](skills/claude-sincero/GUIA.md) |
 | AVATAR | [avatar-que-grava](skills/avatar-que-grava) | O caminho que eu usei pra fazer vídeo meu falando sem gravar: roteiro a partir de um viral, a voz clonada na ElevenLabs, o rosto na Avatrix e a regra do cenário único que tira a cara de IA | [GUIA](skills/avatar-que-grava/GUIA.md) |
 | TIME | [time-no-claude](skills/time-no-claude) | Um chefe de gabinete no Claude que recebe tudo e chama quem resolve: roteirista, narrador com a sua voz, editor, caixa, atendimento e conferente. Nada sai sem a sua aprovação | [GUIA](skills/time-no-claude/GUIA.md) |
+| LIVRO | [livro-de-colorir](skills/livro-de-colorir) | O agente que monta o livro de colorir com historinha pra vender impresso na Amazon em dólar: história, páginas com o personagem igual em todas, capa e o passo a passo do KDP | [GUIA](skills/livro-de-colorir/GUIA.md) |
 
 ## O jeito mais fácil: cole uma mensagem no Claude
 

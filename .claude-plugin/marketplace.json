@@ -346,6 +346,16 @@
       "skills": [
         "./skills/time-no-claude"
       ]
+    },
+    {
+      "name": "livro-de-colorir",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "O agente que monta o livro de colorir infantil com historinha pra vender impresso na Amazon KDP, em dólar: história de 12 páginas, páginas e capa no GPT Image 2.5 e o passo a passo de publicar.",
+      "skills": [
+        "./skills/livro-de-colorir"
+      ]
     }
   ]
 }
