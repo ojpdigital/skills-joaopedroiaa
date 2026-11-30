@@ -336,6 +336,16 @@
       "skills": [
         "./skills/avatar-que-grava"
       ]
+    },
+    {
+      "name": "time-no-claude",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Um chefe de gabinete no Claude Code que recebe todo pedido e chama quem resolve: roteirista, narrador com a sua voz clonada, editor, caixa, atendimento e conferente, com a regra \"nada sai sem a minha aprovação\".",
+      "skills": [
+        "./skills/time-no-claude"
+      ]
     }
   ]
 }

@@ -1,5 +1,8 @@
 # O que mudou
 
+## 1.16.0 (30/11/2026)
+- Skill nova time-no-claude (palavra TIME): um chefe de gabinete no Claude Code que recebe todo pedido e chama quem resolve. São 6 funcionários (subagentes em .claude/agents/): roteirista do seu jeito, narrador com a sua voz clonada, editor de vídeo, caixa, atendimento e conferente. Toda entrega passa pelo conferente e para em "para aprovar": nada sai sem você escrever "aprovado". Instalação testada do zero em 30/11 numa pasta vazia.
+
 ## 1.15.1 (30/11/2026)
 - manter-o-rosto 1.1.0: os 4 prompts agora são as fotos que quem quer viver de conteúdo deseja ter (gravando podcast, trabalhando de um café em outra cidade, foto profissional do perfil que vende, viagem), cada um com a trava do rosto no fim. Testados em 30/11 no GPT Image 2.5 com uma foto de frente tirada em casa: rosto, barba, piercing e alargador iguais nas 4.
 
