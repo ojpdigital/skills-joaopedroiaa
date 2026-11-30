@@ -316,6 +316,16 @@
       "skills": [
         "./skills/manter-o-rosto"
       ]
+    },
+    {
+      "name": "claude-sincero",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "O Claude para de concordar com tudo em toda conversa: a instrução fixa de 8 regras (começa pelo furo, marca a certeza, discorda com motivo e risco, diz \"não sei\"), onde colar e os 3 testes pra ver se pegou.",
+      "skills": [
+        "./skills/claude-sincero"
+      ]
     }
   ]
 }
