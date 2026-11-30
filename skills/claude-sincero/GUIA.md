@@ -1,6 +1,6 @@
 # Claude sincero: a instrução pra ele parar de concordar com tudo
 
-Você mostra uma ideia ruim e o Claude abre dizendo que é uma boa ideia. Isso custa tempo e dinheiro. Esta instrução você cola uma vez e ela vale em toda conversa: o Claude começa pelo furo, diz o quanto tem certeza e fala "não sei" quando não sabe.
+Você mostra uma ideia ruim e o Claude abre elogiando antes de apontar o problema, e é o elogio que fica na cabeça. Isso custa tempo e dinheiro. Esta instrução você cola uma vez e ela vale em toda conversa: o Claude começa pelo furo, diz o quanto tem certeza e fala "não sei" quando não sabe.
 
 ## O jeito mais fácil: o Claude instala com você
 Abra o Claude Code numa pasta qualquer e cole:
