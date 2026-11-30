@@ -211,7 +211,7 @@
       "name": "virality",
       "source": "./",
       "strict": false,
-      "version": "1.1.0",
+      "version": "1.1.1",
       "description": "A skill virality do Jake Schincariol (MIT) em português: acha o que está viralizando no seu nicho, transforma as perguntas dos seus clientes em roteiro viral com o gancho medido e grava com o seu clone na Avatrix.",
       "skills": [
         "./skills/virality"

@@ -4,8 +4,11 @@
 - Skill nova curso-agentes-stanford (palavra STANFORD): as aulas grátis do curso de agentes de IA de Stanford (CS 329Z) na ordem certa, com o link de cada uma, o que ensina em português, a legenda em português e o pedido pra virar a aula em resumo e exercício.
 - Skill nova manter-o-rosto (palavra ROSTO): os 4 prompts testados pra editar foto com IA sem mudar o rosto, o jeito de travar detalhe pequeno e a conferência contra a foto original.
 
+## 1.12.1 (29/11/2026)
+- virality 1.1.1: o passo 7 e os textos de apoio falam só da Avatrix, sem citar a ferramenta de gravação de antes.
+
 ## 1.12.0 (29/11/2026)
-- Skill nova historia-com-desenhinhos (palavra HISTÓRIA): o vídeo longo de canal dark com a história completa de um império ou época, com desenhinhos: plano em capítulos, roteiro, ficha visual, cenas com prompt de imagem, narração, capa e montagem grátis no computador. Sem Google Flow.
+- Skill nova historia-com-desenhinhos (palavra HISTÓRIA): o vídeo longo de canal dark com a história completa de um império ou época, com desenhinhos: plano em capítulos, roteiro, ficha visual, cenas com prompt de imagem, narração, capa e montagem grátis no computador.
 - A palavra FICHA também entrega a skill personagem-com-ia.
 
 ## 1.11.0 (28/11/2026)
@@ -29,7 +32,7 @@
 - Skill nova reuniao-no-claude (palavra REUNIÃO): guia pra instalar o Yogurt (grava chamadas no Meet, Teams e Zoom sem robô, de graça e local), ativar o modo português, ligar o servidor MCP no Claude e rodar 9 prompts prontos de pós-reunião.
 
 ## 1.6.0 (27/11/2026)
-- Skill nova virality (palavra AVATAR): a skill virality do Jake Schincariol (master-skills, MIT) traduzida, com as ferramentas lendo português, a busca das perguntas reais dos clientes e a gravação com o seu clone na Avatrix no lugar do HeyGen. O método é o original; o que mudou está no CREDITOS.md da skill.
+- Skill nova virality (palavra AVATAR): a skill virality do Jake Schincariol (master-skills, MIT) traduzida, com as ferramentas lendo português, a busca das perguntas reais dos clientes e a gravação com o seu clone na Avatrix. O método é o original; o que mudou está no CREDITOS.md da skill.
 
 ## 1.5.0 (27/11/2026)
 - Skill nova canal-dark-3d (palavra DARK): os 6 prompts que montam um Short de canal dark em 3D no formato "X vs Y" (ideia, roteiro em fases, cenas em corte com etiquetas, narração, pergunta do próximo desafio e rotina do canal). Vem com um exemplo pronto, CAIXA D'ÁGUA VS ENCHENTE.

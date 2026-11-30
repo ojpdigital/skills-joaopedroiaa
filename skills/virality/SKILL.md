@@ -210,10 +210,9 @@ No "gera" ou no "grava", acrescente uma linha em `~/.claude/virality/log.md`: da
 gancho, palavra. Na próxima rodada, leia e peça as views, pra os resultados dele entrarem no
 passo 2.
 
-## Passo 7: gerar com o seu clone na Avatrix (no lugar do HeyGen)
+## Passo 7: gerar com o seu clone na Avatrix
 
-No vídeo do Jake, o roteiro vai pro agente de vídeo do HeyGen com o avatar pessoal. Aqui ele vai
-pra Avatrix, com o clone do usuário. Leia `references/avatrix.md` inteiro antes deste passo: lá
+O roteiro vai pra Avatrix, com o clone do usuário. Leia `references/avatrix.md` inteiro antes deste passo: lá
 estão o caminho no site, o caminho pelo conector, o formato do pedido e as travas de dinheiro.
 
 Em resumo:
