@@ -1,58 +1,61 @@
-# Editar foto com IA sem mudar o seu rosto: os 4 prompts testados
+# Foto de criador sem fotógrafo, com o seu rosto igual: os 4 prompts testados
 
-Você pede pra IA só trocar o fundo e ela mexe no seu rosto junto? Isso acontece porque o gerador de imagem redesenha a foto inteira, e o que você não manda manter, ele se sente livre pra mudar. O jeito é dizer **o que muda** e **o que fica**.
+Pra quem quer viver de conteúdo e ainda não tem grana pra fotógrafo: com uma foto sua tirada em casa, você sai gravando podcast, trabalhando de um café em outra cidade, na foto profissional do perfil que vende e na foto de viagem.
+
+O problema: quando você pede pra IA "só trocar o fundo", ela redesenha a foto inteira, e o que você não manda manter, ela se sente livre pra mudar, inclusive o seu rosto. O jeito é dizer **onde você quer estar** e, no fim, **o que não pode mudar**.
 
 ## O jeito mais fácil: o Claude monta o pedido com você
 Abra o Claude Code numa pasta qualquer e cole:
 
 ```text
-Instala e roda pra mim a skill manter-o-rosto do @joaopedroiaa: clona https://github.com/ojpdigital/skills-joaopedroiaa numa pasta temporária, lê o INSTALL.md e segue os passos. Depois me ajuda a montar o pedido pra editar a minha foto sem mudar o meu rosto.
+Instala e roda pra mim a skill manter-o-rosto do @joaopedroiaa: clona https://github.com/ojpdigital/skills-joaopedroiaa numa pasta temporária, lê o INSTALL.md e segue os passos. Depois me ajuda a montar o pedido das minhas fotos de criador sem mudar o meu rosto.
 ```
+
+## Antes: a foto certa
+Use uma foto sua de frente, com o rosto bem iluminado e nítido (pode ser selfie na parede de casa). Anexe essa foto no gerador de imagem que você usa (ChatGPT ou outro) e cole um dos prompts abaixo.
 
 ## Os 4 prompts (troque o que está entre colchetes)
-Anexe a sua foto no ChatGPT (ou no gerador que você usa) e cole:
 
-1. **Trocar o fundo**
+1. **Gravando podcast** (a foto de quem produz conteúdo)
 ```text
-Troque só o fundo desta foto por [FUNDO]. Mantenha meu rosto, meus traços, a roupa e a luz da foto exatamente como estão.
+Me coloque gravando um podcast num estúdio: microfone preto na minha frente, fone no pescoço, parede de espuma acústica e luz neon [COR] ao fundo. Mantenha meu rosto, a barba, [SEUS DETALHES] exatamente como estão.
 ```
-2. **Mudar a pose**
+2. **Trabalhando de um café em outra cidade** (a foto de quem trabalha de qualquer lugar)
 ```text
-Mude só a minha pose para [POSE]. Preserve meu rosto, a roupa e o fundo exatamente iguais.
+Me coloque sentado numa mesa de café na calçada de uma rua de pedra em [CIDADE], fim de tarde, com um café e o notebook aberto na mesa. Mantenha meu rosto, a barba e [SEUS DETALHES] exatamente iguais.
 ```
-3. **Tirar o borrado**
+3. **Foto profissional pro perfil que vende** (a foto de perfil que passa confiança)
 ```text
-Reduza o ruído e o desfoque leve desta foto. Preserve as feições e a textura natural da pele, sem alisar nem mudar nada no rosto.
+Transforme numa foto profissional de perfil: eu de braços cruzados num escritório moderno com janela grande e luz natural, fundo desfocado como lente de fotógrafo. Preserve meu rosto e a textura natural da pele, sem alisar.
 ```
-4. **Qualquer outra edição**
+4. **Viagem** (a foto de quem chegou lá)
 ```text
-Faça só esta edição: [ALTERAÇÃO]. Mantenha meus traços e proporções exatamente iguais.
+Me coloque na varanda de um hotel com vista pro mar ao pôr do sol, de [ROUPA]. Mantenha meus traços e proporções exatamente iguais.
 ```
 
 ## O pulo do gato: liste os seus detalhes
-Detalhe pequeno some fácil (no meu teste, o piercing sumiu na foto que entrou borrada). Acrescente no fim de qualquer prompt:
+Detalhe pequeno é o que mais some. Troque o [SEUS DETALHES] pelos seus, ou acrescente no fim de qualquer prompt:
 ```text
 Mantenha meu rosto exatamente como está, incluindo [DETALHE 1], [DETALHE 2] e [DETALHE 3].
 ```
-Exemplo: "incluindo o piercing de duas bolinhas na sobrancelha, o alargador preto na orelha, o formato da barba".
+Exemplo: "incluindo o piercing na sobrancelha, o alargador preto na orelha e o formato da barba".
 
-## Confira antes de usar
-Ponha a foto original e a nova lado a lado, ampliadas no rosto: olhos, nariz, boca, barba, os seus detalhes e o enquadramento (a IA às vezes mexe no enquadramento). Mudou algo? Mande de novo o mesmo pedido acrescentando o que mudou.
+## Confira antes de postar
+Ponha a sua foto e a nova lado a lado, ampliadas no rosto: olhos, nariz, boca, barba e os seus detalhes. Mudou algo? Mande de novo o mesmo pedido acrescentando o que mudou na lista do "Mantenha".
 
 ## O que eu testei (30/11/2026)
-- Com a minha foto de frente, no gerador de imagem gpt-image-2.5.
-- Pedido solto ("Coloca essa foto num escritório moderno."): trocou o fundo, mas mexeu no enquadramento sem ninguém pedir (o rosto ficou igual).
-- Com os 4 prompts e o do detalhe: rosto, alargador e barba iguais em todas. O piercing só não voltou na foto que já entrou borrada (ela escondia o piercing): por isso liste os seus detalhes.
-- Na pose e na nitidez, o pedido solto também manteve o rosto; a diferença que eu vi foi no enquadramento. Foi 1 tentativa por prompt.
+- Com a minha foto de frente tirada em casa (fundo branco, camiseta preta, piercing na sobrancelha, alargador), no gerador de imagem GPT Image 2.5, formato 3:4.
+- Rodei os 4 prompts acima, 1 vez cada: saí gravando podcast com luz roxa, num café em Lisboa com o bondinho atrás, de braços cruzados num escritório com janela e na varanda com o mar no pôr do sol.
+- Nas 4, o rosto, a barba, o piercing e o alargador ficaram iguais à foto original (conferi ampliado, lado a lado).
 - Não testei o app do ChatGPT em si nem outras ferramentas: pode variar, por isso confira sempre.
 
 ## No fim: confere se deu certo
-1. Você tem o prompt do seu caso com os colchetes trocados.
-2. O prompt lista pelo menos 2 detalhes do seu rosto.
-3. Você comparou a original e a nova, ampliadas no rosto.
-4. Se algo mudou, você mandou de novo com o detalhe na lista.
+1. Você escolheu a foto de frente, nítida e iluminada.
+2. Você tem o prompt da foto que quer, com os colchetes trocados.
+3. O prompt lista pelo menos 2 detalhes do seu rosto.
+4. Você comparou a original e a nova, ampliadas no rosto.
 
-Deu tudo certo? Você tem o pedido pronto e o rosto conferido na foto nova.
+Deu tudo certo? Você tem a foto nova pronta pra postar, com o seu rosto.
 
 ## O próximo passo
 É travando o rosto assim que o Seu João, um senhor que não existe, sai igual em todo vídeo que posta. [Gravei uma aula mostrando como ele foi montado do zero.](https://tutorialdaia.site/aula/?utm_source=github&utm_medium=skill&utm_campaign=manter-o-rosto)
