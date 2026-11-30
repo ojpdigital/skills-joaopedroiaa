@@ -1,5 +1,9 @@
 # O que mudou
 
+## 1.13.0 (30/11/2026)
+- Skill nova curso-agentes-stanford (palavra STANFORD): as aulas grátis do curso de agentes de IA de Stanford (CS 329Z) na ordem certa, com o link de cada uma, o que ensina em português, a legenda em português e o pedido pra virar a aula em resumo e exercício.
+- Skill nova manter-o-rosto (palavra ROSTO): os 4 prompts testados pra editar foto com IA sem mudar o rosto, o jeito de travar detalhe pequeno e a conferência contra a foto original.
+
 ## 1.12.0 (29/11/2026)
 - Skill nova historia-com-desenhinhos (palavra HISTÓRIA): o vídeo longo de canal dark com a história completa de um império ou época, com desenhinhos: plano em capítulos, roteiro, ficha visual, cenas com prompt de imagem, narração, capa e montagem grátis no computador. Sem Google Flow.
 - A palavra FICHA também entrega a skill personagem-com-ia.

@@ -296,6 +296,26 @@
       "skills": [
         "./skills/historia-com-desenhinhos"
       ]
+    },
+    {
+      "name": "curso-agentes-stanford",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Curso grátis de agentes de IA de Stanford (CS 329Z) na ordem certa: as aulas abertas no YouTube, o que cada uma ensina em português, como assistir com legenda em português e um pedido pra virar cada aula em resumo e exercício.",
+      "skills": [
+        "./skills/curso-agentes-stanford"
+      ]
+    },
+    {
+      "name": "manter-o-rosto",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Editar foto com IA sem mudar o rosto: os 4 pedidos testados (trocar o fundo, mudar a pose, tirar o borrado, qualquer edição), como travar detalhe pequeno e a conferência contra a foto original.",
+      "skills": [
+        "./skills/manter-o-rosto"
+      ]
     }
   ]
 }

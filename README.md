@@ -33,6 +33,8 @@ As skills que eu entrego no Instagram, prontas pra usar. Você cola uma mensagem
 | MOTOR | [motor-de-conteudo](skills/motor-de-conteudo) | As 5 montagens no Claude: dossiê do seu tom de voz, radar de pautas, roteirista, editor de vídeo e painel dos números, com o pedido pronto pra colar em cada uma | [GUIA](skills/motor-de-conteudo/GUIA.md) |
 | FAZENDA | [fazenda-de-celular](skills/fazenda-de-celular) | Celulares virtuais na nuvem (GeeLark) comandados pelo Claude por uma frase: passo a passo, usos e cuidados | [GUIA](skills/fazenda-de-celular/GUIA.md) |
 | HISTÓRIA | [historia-com-desenhinhos](skills/historia-com-desenhinhos) | O vídeo longo de canal dark "a história completa de <época> com desenhinhos": plano em capítulos, roteiro, ficha visual fixa, lista de cenas com prompt de imagem, narração pronta pra gravar, capa e montagem grátis | [GUIA](skills/historia-com-desenhinhos/GUIA.md) |
+| STANFORD | [curso-agentes-stanford](skills/curso-agentes-stanford) | O curso grátis de agentes de IA de Stanford na ordem certa pra quem não é engenheiro: o link de cada aula, o que ela ensina em português, a legenda em português e o pedido pra virar a aula em resumo | [GUIA](skills/curso-agentes-stanford/GUIA.md) |
+| ROSTO | [manter-o-rosto](skills/manter-o-rosto) | Os 4 prompts testados pra editar a sua foto com IA sem mudar o seu rosto, e como travar os detalhes que mais somem | [GUIA](skills/manter-o-rosto/GUIA.md) |
 
 ## O jeito mais fácil: cole uma mensagem no Claude
 
