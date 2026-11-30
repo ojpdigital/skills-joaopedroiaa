@@ -1,6 +1,6 @@
 # Passo 7 em detalhe: o vídeo com o seu clone na Avatrix
 
-Este arquivo troca a parte do HeyGen do vídeo do Jake pela Avatrix. O roteiro que chega aqui é o
+Este arquivo é a gravação do vídeo, feita na Avatrix. O roteiro que chega aqui é o
 `virality/<slug>/roteiro.md` do passo 6, já aprovado. Telas do site conferidas em 27/11/2026; o
 formato do pedido de vídeo é o mesmo da skill `fabrica-de-reels` da Avatrix (avatrix-io/skills).
 
@@ -14,7 +14,7 @@ formato do pedido de vídeo é o mesmo da skill `fabrica-de-reels` da Avatrix (a
 
 ## A. O clone (uma vez só, no site)
 
-O HeyGen pede um vídeo curto seu falando. Na Avatrix são fotos e a voz:
+Na Avatrix, o clone se faz com fotos e a voz:
 
 1. avatrix.io > **Personagens** > **Novo personagem** > **Clonagem completa** > **Começar a clonagem**.
 2. Passo "Quem": **Sou eu ou uma pessoa real** ("Fotos de verdade em 7 ângulos e a voz gravada na

@@ -4,7 +4,7 @@ A virality é a skill que o Jake Schincariol (@opusjake) divulga pra escrever
 vídeo curto viral com o Claude. Ela é grátis, de código aberto (licença MIT), e o método é todo
 dele: acha os vídeos que estão bombando no seu nicho, desmonta por que deram certo, reescreve no
 seu jeito, mede o gancho e entrega o roteiro pronto. Eu traduzi pro português, ensinei as
-ferramentas dela a ler português e troquei a gravação do HeyGen pelo seu clone na Avatrix.
+ferramentas dela a ler português e liguei a gravação ao seu clone na Avatrix.
 
 O caminho, igual ao do vídeo:
 1. Você faz o seu clone uma vez (fotos e voz).
