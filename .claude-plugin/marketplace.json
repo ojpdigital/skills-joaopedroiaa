@@ -311,8 +311,8 @@
       "name": "manter-o-rosto",
       "source": "./",
       "strict": false,
-      "version": "1.0.0",
-      "description": "Editar foto com IA sem mudar o rosto: os 4 pedidos testados (trocar o fundo, mudar a pose, tirar o borrado, qualquer edição), como travar detalhe pequeno e a conferência contra a foto original.",
+      "version": "1.1.0",
+      "description": "Foto de criador sem fotógrafo, com o rosto igual: os 4 pedidos testados (gravando podcast, café em outra cidade, foto profissional do perfil que vende, viagem), como travar detalhe pequeno e a conferência contra a foto original.",
       "skills": [
         "./skills/manter-o-rosto"
       ]

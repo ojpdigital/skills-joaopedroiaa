@@ -1,5 +1,8 @@
 # O que mudou
 
+## 1.15.1 (30/11/2026)
+- manter-o-rosto 1.1.0: os 4 prompts agora são as fotos que quem quer viver de conteúdo deseja ter (gravando podcast, trabalhando de um café em outra cidade, foto profissional do perfil que vende, viagem), cada um com a trava do rosto no fim. Testados em 30/11 no GPT Image 2.5 com uma foto de frente tirada em casa: rosto, barba, piercing e alargador iguais nas 4.
+
 ## 1.15.0 (30/11/2026)
 - Skill nova avatar-que-grava (palavra AVATAR): o vídeo com o teu rosto e a tua voz sem gravar, do jeito feito em 30/11: roteiro pelo Claude a partir da transcrição de um viral (mesmo tamanho, gancho no 1º segundo), a voz clonada na ElevenLabs lendo o roteiro inteiro num pedido só, o rosto na Avatrix (Persona Pro, áudio pra vídeo, 7 fotos do rosto + 1 foto do cenário + o áudio, trechos de até ~15 s, pelo conector ou pela API), o pedido de cada trecho pronto pra preencher e a regra do cenário único. Custo medido: uns 75 créditos por um vídeo de ~38 s.
 
