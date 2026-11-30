@@ -36,6 +36,7 @@ As skills que eu entrego no Instagram, prontas pra usar. Você cola uma mensagem
 | STANFORD | [curso-agentes-stanford](skills/curso-agentes-stanford) | O curso grátis de agentes de IA de Stanford na ordem certa pra quem não é engenheiro: o link de cada aula, o que ela ensina em português, a legenda em português e o pedido pra virar a aula em resumo | [GUIA](skills/curso-agentes-stanford/GUIA.md) |
 | ROSTO | [manter-o-rosto](skills/manter-o-rosto) | Os 4 prompts testados pra editar a sua foto com IA sem mudar o seu rosto, e como travar os detalhes que mais somem | [GUIA](skills/manter-o-rosto/GUIA.md) |
 | SINCERO | [claude-sincero](skills/claude-sincero) | A instrução que faz o Claude parar de concordar com tudo em toda conversa: começa pelo furo, marca o quanto tem certeza e diz "não sei", com os 3 testes pra ver se pegou | [GUIA](skills/claude-sincero/GUIA.md) |
+| AVATAR | [avatar-que-grava](skills/avatar-que-grava) | O caminho que eu usei pra fazer vídeo meu falando sem gravar: roteiro a partir de um viral, a voz clonada na ElevenLabs, o rosto na Avatrix e a regra do cenário único que tira a cara de IA | [GUIA](skills/avatar-que-grava/GUIA.md) |
 
 ## O jeito mais fácil: cole uma mensagem no Claude
 

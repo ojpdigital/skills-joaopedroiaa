@@ -1,5 +1,8 @@
 # O que mudou
 
+## 1.15.0 (30/11/2026)
+- Skill nova avatar-que-grava (palavra AVATAR): o vídeo com o teu rosto e a tua voz sem gravar, do jeito feito em 30/11: roteiro pelo Claude a partir da transcrição de um viral (mesmo tamanho, gancho no 1º segundo), a voz clonada na ElevenLabs lendo o roteiro inteiro num pedido só, o rosto na Avatrix (Persona Pro, áudio pra vídeo, 7 fotos do rosto + 1 foto do cenário + o áudio, trechos de até ~15 s, pelo conector ou pela API), o pedido de cada trecho pronto pra preencher e a regra do cenário único. Custo medido: uns 75 créditos por um vídeo de ~38 s.
+
 ## 1.14.0 (30/11/2026)
 - Skill nova claude-sincero (palavra SINCERO): a instrução de 8 regras que faz o Claude parar de concordar com tudo em toda conversa (começa pelo furo, marca [Certeza]/[Provável]/[Chute], discorda com motivo, alternativa e maior risco, segura a posição sem dado novo e diz "não sei"), onde colar no site, no app e no Claude Code, e os 3 testes pra ver se pegou. Testada em 30/11 no Claude Sonnet 5.5.
 

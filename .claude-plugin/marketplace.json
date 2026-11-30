@@ -326,6 +326,16 @@
       "skills": [
         "./skills/claude-sincero"
       ]
+    },
+    {
+      "name": "avatar-que-grava",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Vídeo com o teu rosto e a tua voz sem gravar: roteiro a partir de um viral do nicho, a voz clonada na ElevenLabs lendo tudo de uma vez, o rosto na Avatrix (Persona Pro, 7 fotos + 1 cenário + o áudio) e a regra do cenário único que tira a cara de IA.",
+      "skills": [
+        "./skills/avatar-que-grava"
+      ]
     }
   ]
 }
