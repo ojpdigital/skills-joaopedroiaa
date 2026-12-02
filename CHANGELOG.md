@@ -1,5 +1,8 @@
 # O que mudou
 
+## 1.17.0 (02/12/2026)
+- Skill nova cursos-gratis-do-governo (palavra GOVERNO): as 5 plataformas públicas de curso grátis com certificado (Caminho Digital / Escola do Trabalhador 4.0 com a Microsoft, Hackers do Bem, Lúmina da UFRGS, AVASUS da UFRN com o SUS e AVAMEC do MEC), com a escolha pelo objetivo, o link oficial de cada uma (conferido no ar em 02/12) e o passo a passo até o certificado.
+
 ## 1.16.0 (30/11/2026)
 - Skill nova time-no-claude (palavra TIME): um chefe de gabinete no Claude Code que recebe todo pedido e chama quem resolve. São 6 funcionários (subagentes em .claude/agents/): roteirista do seu jeito, narrador com a sua voz clonada, editor de vídeo, caixa, atendimento e conferente. Toda entrega passa pelo conferente e para em "para aprovar": nada sai sem você escrever "aprovado". Instalação testada do zero em 30/11 numa pasta vazia.
 

@@ -346,6 +346,16 @@
       "skills": [
         "./skills/time-no-claude"
       ]
+    },
+    {
+      "name": "cursos-gratis-do-governo",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Os 5 cursos grátis do governo com certificado (Caminho Digital, Hackers do Bem, Lúmina, AVASUS e AVAMEC): escolhe pelo seu objetivo, dá o link oficial e o passo a passo até o certificado.",
+      "skills": [
+        "./skills/cursos-gratis-do-governo"
+      ]
     }
   ]
 }
