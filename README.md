@@ -39,6 +39,7 @@ As skills que eu entrego no Instagram, prontas pra usar. Você cola uma mensagem
 | AVATAR | [avatar-que-grava](skills/avatar-que-grava) | O caminho que eu usei pra fazer vídeo meu falando sem gravar: roteiro a partir de um viral, a voz clonada na ElevenLabs, o rosto na Avatrix e a regra do cenário único que tira a cara de IA | [GUIA](skills/avatar-que-grava/GUIA.md) |
 | TIME | [time-no-claude](skills/time-no-claude) | Um chefe de gabinete no Claude que recebe tudo e chama quem resolve: roteirista, narrador com a sua voz, editor, caixa, atendimento e conferente. Nada sai sem a sua aprovação | [GUIA](skills/time-no-claude/GUIA.md) |
 | GOVERNO | [cursos-gratis-do-governo](skills/cursos-gratis-do-governo) | Os 5 cursos grátis do governo com certificado (Caminho Digital com a Microsoft, Hackers do Bem, Lúmina da UFRGS, AVASUS e AVAMEC): o certo pro seu objetivo, o link oficial e o passo a passo do certificado | [GUIA](skills/cursos-gratis-do-governo/GUIA.md) |
+| WILD | [fotos-wide-angle](skills/fotos-wide-angle) | Fotos em wide angle que saltam da tela com a sua influencer de IA: a regra da distância, os 4 prompts testados e o prompt do vídeo | [GUIA](skills/fotos-wide-angle/GUIA.md) |
 
 ## O jeito mais fácil: cole uma mensagem no Claude
 

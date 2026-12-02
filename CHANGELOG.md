@@ -1,5 +1,8 @@
 # O que mudou
 
+## 1.18.0 (02/12/2026)
+- Skill nova fotos-wide-angle (palavra WILD): fotos ultrarrealistas em lente grande-angular com a sua influencer de IA. A regra (o segredo é a distância; diga onde a câmera está e o que fica colado nela), 4 prompts testados em 02/12 na Avatrix com a personagem marcada (mão na lente, rosto de cima, produto protagonista e a foto normal pra comparar) e o prompt que vira a foto em vídeo.
+
 ## 1.17.0 (02/12/2026)
 - Skill nova cursos-gratis-do-governo (palavra GOVERNO): as 5 plataformas públicas de curso grátis com certificado (Caminho Digital / Escola do Trabalhador 4.0 com a Microsoft, Hackers do Bem, Lúmina da UFRGS, AVASUS da UFRN com o SUS e AVAMEC do MEC), com a escolha pelo objetivo, o link oficial de cada uma (conferido no ar em 02/12) e o passo a passo até o certificado.
 

@@ -356,6 +356,16 @@
       "skills": [
         "./skills/cursos-gratis-do-governo"
       ]
+    },
+    {
+      "name": "fotos-wide-angle",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Fotos ultrarrealistas em lente grande-angular (wide angle) que parecem saltar da tela, com a sua influencer de IA: os prompts testados (mão na lente, rosto de cima, produto protagonista, foto normal) e o prompt que vira a foto em vídeo.",
+      "skills": [
+        "./skills/fotos-wide-angle"
+      ]
     }
   ]
 }
