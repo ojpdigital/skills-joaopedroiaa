@@ -1,5 +1,8 @@
 # O que mudou
 
+## 1.20.0 (03/12/2026)
+- Skill nova repositorios-gratis (palavra PODER): os 10 repositórios grátis do GitHub do vídeo, na ordem do mais simples ao mais poderoso (yt-dlp, Handy, Diagram Design, Humanizer, HyperFrames, OpenMontage, Chatterbox, Ollama, Superpowers e Paperclip), com o link oficial, o comando que instala e roda cada um (conferidos nos LEIA-ME e nos pacotes oficiais em 03/12) e a primeira rodada de verdade de cada um.
+
 ## 1.19.0 (03/12/2026)
 - Skill nova personagem-do-livro (palavra BRUXO): recria qualquer personagem de livro do jeito que o livro descreve, nada parecido com o do filme. A regra (todos os detalhes físicos do livro, sem o nome do personagem), os prompts da foto do rosto e da foto do detalhe testados em 03/12 na Avatrix (Nano Banana 2; o GPT Image 2.5 recusou) e o prompt do vídeo que começa no detalhe e termina no rosto (Veo 3.1 Fast).
 

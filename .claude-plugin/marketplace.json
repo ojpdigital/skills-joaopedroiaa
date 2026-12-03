@@ -376,6 +376,16 @@
       "skills": [
         "./skills/personagem-do-livro"
       ]
+    },
+    {
+      "name": "repositorios-gratis",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Os 10 repositórios grátis do GitHub, do mais simples ao mais poderoso (yt-dlp, Handy, Diagram Design, Humanizer, HyperFrames, OpenMontage, Chatterbox, Ollama, Superpowers e Paperclip): o link oficial, o que cada um faz e o comando que instala e roda cada um.",
+      "skills": [
+        "./skills/repositorios-gratis"
+      ]
     }
   ]
 }

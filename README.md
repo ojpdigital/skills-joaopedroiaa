@@ -41,6 +41,7 @@ As skills que eu entrego no Instagram, prontas pra usar. Você cola uma mensagem
 | GOVERNO | [cursos-gratis-do-governo](skills/cursos-gratis-do-governo) | Os 5 cursos grátis do governo com certificado (Caminho Digital com a Microsoft, Hackers do Bem, Lúmina da UFRGS, AVASUS e AVAMEC): o certo pro seu objetivo, o link oficial e o passo a passo do certificado | [GUIA](skills/cursos-gratis-do-governo/GUIA.md) |
 | WILD | [fotos-wide-angle](skills/fotos-wide-angle) | Fotos em wide angle que saltam da tela com a sua influencer de IA: a regra da distância, os 4 prompts testados e o prompt do vídeo | [GUIA](skills/fotos-wide-angle/GUIA.md) |
 | BRUXO | [personagem-do-livro](skills/personagem-do-livro) | Qualquer personagem de livro do jeito que o livro descreve, nada parecido com o filme: os prompts das duas fotos e do vídeo que revela o personagem | [GUIA](skills/personagem-do-livro/GUIA.md) |
+| PODER | [repositorios-gratis](skills/repositorios-gratis) | 10 repositórios grátis do GitHub, cada vez mais poderosos: do yt-dlp (baixa qualquer vídeo) ao Paperclip (uma empresa de agentes de IA), com o link oficial e o comando que instala cada um | [GUIA](skills/repositorios-gratis/GUIA.md) |
 
 ## O jeito mais fácil: cole uma mensagem no Claude
 
