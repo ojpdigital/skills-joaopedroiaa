@@ -366,6 +366,16 @@
       "skills": [
         "./skills/fotos-wide-angle"
       ]
+    },
+    {
+      "name": "personagem-do-livro",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "Recria qualquer personagem de livro do jeito que o livro descreve (e não como o filme mostrou): os prompts das duas fotos (detalhe e rosto) e o do vídeo que revela o personagem, testados na Avatrix.",
+      "skills": [
+        "./skills/personagem-do-livro"
+      ]
     }
   ]
 }

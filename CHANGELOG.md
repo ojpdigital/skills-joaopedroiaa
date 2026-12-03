@@ -1,5 +1,8 @@
 # O que mudou
 
+## 1.19.0 (03/12/2026)
+- Skill nova personagem-do-livro (palavra BRUXO): recria qualquer personagem de livro do jeito que o livro descreve, nada parecido com o do filme. A regra (todos os detalhes físicos do livro, sem o nome do personagem), os prompts da foto do rosto e da foto do detalhe testados em 03/12 na Avatrix (Nano Banana 2; o GPT Image 2.5 recusou) e o prompt do vídeo que começa no detalhe e termina no rosto (Veo 3.1 Fast).
+
 ## 1.18.0 (02/12/2026)
 - Skill nova fotos-wide-angle (palavra WILD): fotos ultrarrealistas em lente grande-angular com a sua influencer de IA. A regra (o segredo é a distância; diga onde a câmera está e o que fica colado nela), 4 prompts testados em 02/12 na Avatrix com a personagem marcada (mão na lente, rosto de cima, produto protagonista e a foto normal pra comparar) e o prompt que vira a foto em vídeo.
 

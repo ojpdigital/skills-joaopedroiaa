@@ -40,6 +40,7 @@ As skills que eu entrego no Instagram, prontas pra usar. Você cola uma mensagem
 | TIME | [time-no-claude](skills/time-no-claude) | Um chefe de gabinete no Claude que recebe tudo e chama quem resolve: roteirista, narrador com a sua voz, editor, caixa, atendimento e conferente. Nada sai sem a sua aprovação | [GUIA](skills/time-no-claude/GUIA.md) |
 | GOVERNO | [cursos-gratis-do-governo](skills/cursos-gratis-do-governo) | Os 5 cursos grátis do governo com certificado (Caminho Digital com a Microsoft, Hackers do Bem, Lúmina da UFRGS, AVASUS e AVAMEC): o certo pro seu objetivo, o link oficial e o passo a passo do certificado | [GUIA](skills/cursos-gratis-do-governo/GUIA.md) |
 | WILD | [fotos-wide-angle](skills/fotos-wide-angle) | Fotos em wide angle que saltam da tela com a sua influencer de IA: a regra da distância, os 4 prompts testados e o prompt do vídeo | [GUIA](skills/fotos-wide-angle/GUIA.md) |
+| BRUXO | [personagem-do-livro](skills/personagem-do-livro) | Qualquer personagem de livro do jeito que o livro descreve, nada parecido com o filme: os prompts das duas fotos e do vídeo que revela o personagem | [GUIA](skills/personagem-do-livro/GUIA.md) |
 
 ## O jeito mais fácil: cole uma mensagem no Claude
 
