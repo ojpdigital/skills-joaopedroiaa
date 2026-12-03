@@ -1,5 +1,8 @@
 # O que mudou
 
+## 1.21.0 (03/12/2026)
+- Skill nova desenho-animado-claude (palavra DESENHO): o prompt completo pro Claude transformar uma história real num desenho animado vertical de 60 a 90 s desenhado em código (SVG animado no HyperFrames), os 5 tipos de história que mais dão views e como postar como YouTube Shorts com capa personalizada.
+
 ## 1.20.0 (03/12/2026)
 - Skill nova repositorios-gratis (palavra PODER): os 10 repositórios grátis do GitHub do vídeo, na ordem do mais simples ao mais poderoso (yt-dlp, Handy, Diagram Design, Humanizer, HyperFrames, OpenMontage, Chatterbox, Ollama, Superpowers e Paperclip), com o link oficial, o comando que instala e roda cada um (conferidos nos LEIA-ME e nos pacotes oficiais em 03/12) e a primeira rodada de verdade de cada um.
 

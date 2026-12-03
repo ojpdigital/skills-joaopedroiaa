@@ -386,6 +386,16 @@
       "skills": [
         "./skills/repositorios-gratis"
       ]
+    },
+    {
+      "name": "desenho-animado-claude",
+      "source": "./",
+      "strict": false,
+      "version": "1.0.0",
+      "description": "O prompt do desenho animado feito pelo Claude em código: história real, elenco e paleta, cada cena desenhada em SVG animado e o MP4 vertical de 60 a 90 s, mais os 5 tipos de história que mais dão views e como postar como YouTube Shorts com capa personalizada.",
+      "skills": [
+        "./skills/desenho-animado-claude"
+      ]
     }
   ]
 }
